@@ -1,0 +1,30 @@
+{
+  "fiber_id": "F107",
+  "fiber_length_km": 10.34,
+  "n_measurements": 140,
+  "first_timestamp": "2026-01-01T03:00:00",
+  "last_timestamp": "2026-05-23T03:00:00",
+  "baseline_loss_db": 3.0845000000000002,
+  "last": {
+    "timestamp": "2026-05-23T03:00:00",
+    "wavelength_nm": 1650,
+    "pulse_ns": 10,
+    "snr_db": 13.7,
+    "total_loss_db": 43.115,
+    "delta_loss_db": 40.0305,
+    "n_events": 1,
+    "max_event_loss_db": 40.0,
+    "max_reflectance_db": -13.8,
+    "event_position_m": 1816.1,
+    "event_type": "fiber_cut"
+  },
+  "risk": {
+    "score": 1.0,
+    "level": "failed",
+    "method": "rules",
+    "horizon_days": 7,
+    "reasons": [
+      "A última medição indica corte da fibra."
+    ]
+  }
+}

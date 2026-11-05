@@ -1,0 +1,30 @@
+{
+  "fiber_id": "F001",
+  "fiber_length_km": 13.29,
+  "n_measurements": 126,
+  "first_timestamp": "2026-01-01T03:00:00",
+  "last_timestamp": "2026-05-09T03:00:00",
+  "baseline_loss_db": 4.6745,
+  "last": {
+    "timestamp": "2026-05-09T03:00:00",
+    "wavelength_nm": 1650,
+    "pulse_ns": 10,
+    "snr_db": 25.9,
+    "total_loss_db": 7.761,
+    "delta_loss_db": 3.0865,
+    "n_events": 5,
+    "max_event_loss_db": 3.054,
+    "max_reflectance_db": -25.8,
+    "event_position_m": 3418.7,
+    "event_type": "dirty_connector"
+  },
+  "risk": {
+    "score": 1.0,
+    "level": "failed",
+    "method": "rules",
+    "horizon_days": 7,
+    "reasons": [
+      "A perda do evento (3,05 dB) atingiu o limite de falha (3,0 dB)."
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "score": 0.244,
+  "level": "medium",
+  "method": "ml_model",
+  "horizon_days": 7,
+  "reasons": [
+    "O modelo de IA estima 24% de probabilidade de falha nos próximos 7 dias.",
+    "Os limiares fixos ainda não indicam risco; o modelo identificou um padrão de degradação nas últimas medições."
+  ],
+  "fiber_id": "F145",
+  "as_of": "2026-06-29T03:00:00",
+  "fail_loss_db": 3.0,
+  "metrics": {
+    "current_event_loss_db": 2.88,
+    "slope_db_per_day": 0.0063,
+    "days_to_threshold": null
+  }
+}

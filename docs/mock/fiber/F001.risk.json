@@ -1,0 +1,17 @@
+{
+  "score": 1.0,
+  "level": "failed",
+  "method": "rules",
+  "horizon_days": 7,
+  "reasons": [
+    "A perda do evento (3,05 dB) atingiu o limite de falha (3,0 dB)."
+  ],
+  "fiber_id": "F001",
+  "as_of": "2026-05-09T03:00:00",
+  "fail_loss_db": 3.0,
+  "metrics": {
+    "current_event_loss_db": 2.746,
+    "slope_db_per_day": 0.1262,
+    "days_to_threshold": 2.0
+  }
+}

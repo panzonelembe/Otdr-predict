@@ -1,0 +1,32 @@
+{
+  "fiber_id": "F162",
+  "fiber_length_km": 13.97,
+  "n_measurements": 175,
+  "first_timestamp": "2026-01-01T03:00:00",
+  "last_timestamp": "2026-06-29T03:00:00",
+  "baseline_loss_db": 4.596,
+  "last": {
+    "timestamp": "2026-06-29T03:00:00",
+    "wavelength_nm": 1650,
+    "pulse_ns": 10,
+    "snr_db": 17.3,
+    "total_loss_db": 7.281,
+    "delta_loss_db": 2.6849999999999996,
+    "n_events": 5,
+    "max_event_loss_db": 2.656,
+    "max_reflectance_db": -28.1,
+    "event_position_m": 6384.4,
+    "event_type": "dirty_connector"
+  },
+  "risk": {
+    "score": 0.619,
+    "level": "high",
+    "method": "ml_model",
+    "horizon_days": 7,
+    "reasons": [
+      "O modelo de IA estima 62% de probabilidade de falha nos próximos 7 dias.",
+      "A perda do evento (1,93 dB) está a subir 0,096 dB/dia.",
+      "Mantendo o ritmo, atinge o limite de falha em cerca de 11 dias."
+    ]
+  }
+}

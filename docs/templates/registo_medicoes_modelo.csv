@@ -1,0 +1,3 @@
+fiber_id,timestamp,ficheiro_sor,otdr_modelo,wavelength_nm,pulse_ns,alcance_km,media_s,operador,notas
+L001,2026-10-29T10:00:00,L001_20261029_100000.sor,Mini-OTDR,1550,160,8,15,Eng.Alda,medicao zero (fibra intacta)
+L001,2026-10-29T10:20:00,L001_20261029_102000.sor,Mini-OTDR,1550,160,8,15,Eng.Alda,curvatura passo 1

@@ -1,0 +1,17 @@
+{
+  "score": 1.0,
+  "level": "failed",
+  "method": "rules",
+  "horizon_days": 7,
+  "reasons": [
+    "A última medição indica corte da fibra."
+  ],
+  "fiber_id": "F172",
+  "as_of": "2026-01-17T03:00:00",
+  "fail_loss_db": 3.0,
+  "metrics": {
+    "current_event_loss_db": 0.228,
+    "slope_db_per_day": 0.9959,
+    "days_to_threshold": 2.8
+  }
+}

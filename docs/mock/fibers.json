@@ -1,0 +1,6024 @@
+{
+  "total": 200,
+  "counts": {
+    "low": 139,
+    "medium": 1,
+    "high": 3,
+    "failed": 57
+  },
+  "items": [
+    {
+      "fiber_id": "F172",
+      "fiber_length_km": 21.87,
+      "n_measurements": 17,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-01-17T03:00:00",
+      "baseline_loss_db": 6.1105,
+      "last": {
+        "timestamp": "2026-01-17T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 18.1,
+        "total_loss_db": 46.169,
+        "delta_loss_db": 40.058499999999995,
+        "n_events": 2,
+        "max_event_loss_db": 40.0,
+        "max_reflectance_db": -14.2,
+        "event_position_m": 11605.1,
+        "event_type": "fiber_cut"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A última medição indica corte da fibra."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F107",
+      "fiber_length_km": 10.34,
+      "n_measurements": 140,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-05-23T03:00:00",
+      "baseline_loss_db": 3.0845000000000002,
+      "last": {
+        "timestamp": "2026-05-23T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 13.7,
+        "total_loss_db": 43.115,
+        "delta_loss_db": 40.0305,
+        "n_events": 1,
+        "max_event_loss_db": 40.0,
+        "max_reflectance_db": -13.8,
+        "event_position_m": 1816.1,
+        "event_type": "fiber_cut"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A última medição indica corte da fibra."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F041",
+      "fiber_length_km": 20.61,
+      "n_measurements": 145,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-05-27T03:00:00",
+      "baseline_loss_db": 6.191,
+      "last": {
+        "timestamp": "2026-05-27T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 21.3,
+        "total_loss_db": 46.217,
+        "delta_loss_db": 40.025999999999996,
+        "n_events": 1,
+        "max_event_loss_db": 40.0,
+        "max_reflectance_db": -14.3,
+        "event_position_m": 3659.8,
+        "event_type": "fiber_cut"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A última medição indica corte da fibra."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F101",
+      "fiber_length_km": 8.66,
+      "n_measurements": 17,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-01-17T03:00:00",
+      "baseline_loss_db": 3.1515,
+      "last": {
+        "timestamp": "2026-01-17T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 22.1,
+        "total_loss_db": 43.175,
+        "delta_loss_db": 40.0235,
+        "n_events": 2,
+        "max_event_loss_db": 40.0,
+        "max_reflectance_db": -13.7,
+        "event_position_m": 1966.2,
+        "event_type": "fiber_cut"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A última medição indica corte da fibra."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F196",
+      "fiber_length_km": 17.0,
+      "n_measurements": 101,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-04-13T03:00:00",
+      "baseline_loss_db": 5.561,
+      "last": {
+        "timestamp": "2026-04-13T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 28.3,
+        "total_loss_db": 45.581,
+        "delta_loss_db": 40.02,
+        "n_events": 3,
+        "max_event_loss_db": 40.0,
+        "max_reflectance_db": -14.0,
+        "event_position_m": 9014.7,
+        "event_type": "fiber_cut"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A última medição indica corte da fibra."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F022",
+      "fiber_length_km": 9.49,
+      "n_measurements": 30,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-02-01T03:00:00",
+      "baseline_loss_db": 3.229,
+      "last": {
+        "timestamp": "2026-02-01T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 20.0,
+        "total_loss_db": 43.244,
+        "delta_loss_db": 40.015,
+        "n_events": 2,
+        "max_event_loss_db": 40.0,
+        "max_reflectance_db": -14.4,
+        "event_position_m": 4048.1,
+        "event_type": "fiber_cut"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A última medição indica corte da fibra."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F199",
+      "fiber_length_km": 10.01,
+      "n_measurements": 13,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-01-13T03:00:00",
+      "baseline_loss_db": 3.1315,
+      "last": {
+        "timestamp": "2026-01-13T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 27.6,
+        "total_loss_db": 43.126,
+        "delta_loss_db": 39.994499999999995,
+        "n_events": 3,
+        "max_event_loss_db": 40.0,
+        "max_reflectance_db": -14.5,
+        "event_position_m": 7817.8,
+        "event_type": "fiber_cut"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A última medição indica corte da fibra."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F017",
+      "fiber_length_km": 19.99,
+      "n_measurements": 21,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-01-22T03:00:00",
+      "baseline_loss_db": 6.3235,
+      "last": {
+        "timestamp": "2026-01-22T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 22.7,
+        "total_loss_db": 46.302,
+        "delta_loss_db": 39.9785,
+        "n_events": 2,
+        "max_event_loss_db": 40.0,
+        "max_reflectance_db": -14.6,
+        "event_position_m": 5717.5,
+        "event_type": "fiber_cut"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A última medição indica corte da fibra."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F084",
+      "fiber_length_km": 14.25,
+      "n_measurements": 112,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-04-26T03:00:00",
+      "baseline_loss_db": 4.6555,
+      "last": {
+        "timestamp": "2026-04-26T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 21.6,
+        "total_loss_db": 44.63,
+        "delta_loss_db": 39.974500000000006,
+        "n_events": 4,
+        "max_event_loss_db": 40.0,
+        "max_reflectance_db": -13.6,
+        "event_position_m": 11299.0,
+        "event_type": "fiber_cut"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A última medição indica corte da fibra."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F025",
+      "fiber_length_km": 2.81,
+      "n_measurements": 164,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-19T03:00:00",
+      "baseline_loss_db": 1.072,
+      "last": {
+        "timestamp": "2026-06-19T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 22.0,
+        "total_loss_db": 41.042,
+        "delta_loss_db": 39.97,
+        "n_events": 2,
+        "max_event_loss_db": 40.0,
+        "max_reflectance_db": -13.2,
+        "event_position_m": 997.9,
+        "event_type": "fiber_cut"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A última medição indica corte da fibra."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F076",
+      "fiber_length_km": 2.42,
+      "n_measurements": 128,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-05-09T03:00:00",
+      "baseline_loss_db": 1.5065,
+      "last": {
+        "timestamp": "2026-05-09T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 25.7,
+        "total_loss_db": 41.469,
+        "delta_loss_db": 39.9625,
+        "n_events": 5,
+        "max_event_loss_db": 40.0,
+        "max_reflectance_db": -14.4,
+        "event_position_m": 1586.8,
+        "event_type": "fiber_cut"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A última medição indica corte da fibra."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F096",
+      "fiber_length_km": 13.21,
+      "n_measurements": 113,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-04-28T03:00:00",
+      "baseline_loss_db": 4.6434999999999995,
+      "last": {
+        "timestamp": "2026-04-28T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 20.1,
+        "total_loss_db": 44.594,
+        "delta_loss_db": 39.950500000000005,
+        "n_events": 4,
+        "max_event_loss_db": 40.0,
+        "max_reflectance_db": -14.1,
+        "event_position_m": 7698.4,
+        "event_type": "fiber_cut"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A última medição indica corte da fibra."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F028",
+      "fiber_length_km": 9.7,
+      "n_measurements": 55,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-02-26T03:00:00",
+      "baseline_loss_db": 3.8,
+      "last": {
+        "timestamp": "2026-02-26T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 16.4,
+        "total_loss_db": 43.719,
+        "delta_loss_db": 39.919000000000004,
+        "n_events": 3,
+        "max_event_loss_db": 40.0,
+        "max_reflectance_db": -13.7,
+        "event_position_m": 4723.4,
+        "event_type": "fiber_cut"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A última medição indica corte da fibra."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F016",
+      "fiber_length_km": 23.06,
+      "n_measurements": 21,
+      "first_timestamp": "2026-01-02T03:00:00",
+      "last_timestamp": "2026-01-22T03:00:00",
+      "baseline_loss_db": 6.6884999999999994,
+      "last": {
+        "timestamp": "2026-01-22T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 16.8,
+        "total_loss_db": 46.599,
+        "delta_loss_db": 39.9105,
+        "n_events": 1,
+        "max_event_loss_db": 40.0,
+        "max_reflectance_db": -13.9,
+        "event_position_m": 3151.4,
+        "event_type": "fiber_cut"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A última medição indica corte da fibra."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F037",
+      "fiber_length_km": 8.86,
+      "n_measurements": 55,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-02-25T03:00:00",
+      "baseline_loss_db": 3.2855,
+      "last": {
+        "timestamp": "2026-02-25T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 26.4,
+        "total_loss_db": 6.942,
+        "delta_loss_db": 3.6565000000000003,
+        "n_events": 7,
+        "max_event_loss_db": 3.628,
+        "max_reflectance_db": -26.5,
+        "event_position_m": 6832.4,
+        "event_type": "dirty_connector"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,63 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F109",
+      "fiber_length_km": 16.91,
+      "n_measurements": 97,
+      "first_timestamp": "2026-01-02T03:00:00",
+      "last_timestamp": "2026-04-10T03:00:00",
+      "baseline_loss_db": 5.4825,
+      "last": {
+        "timestamp": "2026-04-10T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 21.6,
+        "total_loss_db": 9.055,
+        "delta_loss_db": 3.5725,
+        "n_events": 5,
+        "max_event_loss_db": 3.519,
+        "max_reflectance_db": -24.7,
+        "event_position_m": 6849.0,
+        "event_type": "dirty_connector"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,52 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F038",
+      "fiber_length_km": 4.91,
+      "n_measurements": 158,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-15T03:00:00",
+      "baseline_loss_db": 2.048,
+      "last": {
+        "timestamp": "2026-06-15T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 16.7,
+        "total_loss_db": 5.471,
+        "delta_loss_db": 3.423,
+        "n_events": 6,
+        "max_event_loss_db": 3.56,
+        "max_reflectance_db": -45.7,
+        "event_position_m": 2780.8,
+        "event_type": "bending_event"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,56 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F029",
+      "fiber_length_km": 6.45,
+      "n_measurements": 119,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-05-01T03:00:00",
+      "baseline_loss_db": 2.5810000000000004,
+      "last": {
+        "timestamp": "2026-05-01T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 16.4,
+        "total_loss_db": 5.945,
+        "delta_loss_db": 3.364,
+        "n_events": 5,
+        "max_event_loss_db": 3.194,
+        "max_reflectance_db": -46.5,
+        "event_position_m": 1850.6,
+        "event_type": "bending_event"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,19 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F195",
+      "fiber_length_km": 11.7,
+      "n_measurements": 94,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-04-07T03:00:00",
+      "baseline_loss_db": 3.7635,
+      "last": {
+        "timestamp": "2026-04-07T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 18.8,
+        "total_loss_db": 7.11,
+        "delta_loss_db": 3.3465000000000003,
+        "n_events": 7,
+        "max_event_loss_db": 3.386,
+        "max_reflectance_db": -47.4,
+        "event_position_m": 10168.8,
+        "event_type": "bending_event"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,39 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F071",
+      "fiber_length_km": 8.02,
+      "n_measurements": 163,
+      "first_timestamp": "2026-01-02T03:00:00",
+      "last_timestamp": "2026-06-14T03:00:00",
+      "baseline_loss_db": 3.0515,
+      "last": {
+        "timestamp": "2026-06-14T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 27.1,
+        "total_loss_db": 6.348,
+        "delta_loss_db": 3.2965,
+        "n_events": 7,
+        "max_event_loss_db": 3.295,
+        "max_reflectance_db": -24.2,
+        "event_position_m": 1437.7,
+        "event_type": "dirty_connector"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,29 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F182",
+      "fiber_length_km": 17.78,
+      "n_measurements": 100,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-04-13T03:00:00",
+      "baseline_loss_db": 5.5435,
+      "last": {
+        "timestamp": "2026-04-13T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 24.8,
+        "total_loss_db": 8.795,
+        "delta_loss_db": 3.2515,
+        "n_events": 7,
+        "max_event_loss_db": 3.326,
+        "max_reflectance_db": -47.0,
+        "event_position_m": 10473.3,
+        "event_type": "bending_event"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,33 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F097",
+      "fiber_length_km": 13.0,
+      "n_measurements": 100,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-04-10T03:00:00",
+      "baseline_loss_db": 4.1530000000000005,
+      "last": {
+        "timestamp": "2026-04-10T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 23.5,
+        "total_loss_db": 7.381,
+        "delta_loss_db": 3.2279999999999998,
+        "n_events": 3,
+        "max_event_loss_db": 3.33,
+        "max_reflectance_db": -50.2,
+        "event_position_m": 8272.5,
+        "event_type": "bending_event"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,33 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F023",
+      "fiber_length_km": 8.25,
+      "n_measurements": 133,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-05-19T03:00:00",
+      "baseline_loss_db": 2.924,
+      "last": {
+        "timestamp": "2026-05-19T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 13.9,
+        "total_loss_db": 6.127,
+        "delta_loss_db": 3.203,
+        "n_events": 4,
+        "max_event_loss_db": 3.118,
+        "max_reflectance_db": -24.9,
+        "event_position_m": 7180.7,
+        "event_type": "dirty_connector"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,12 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F100",
+      "fiber_length_km": 13.22,
+      "n_measurements": 175,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-28T03:00:00",
+      "baseline_loss_db": 4.0385,
+      "last": {
+        "timestamp": "2026-06-28T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 28.9,
+        "total_loss_db": 7.235,
+        "delta_loss_db": 3.1965000000000003,
+        "n_events": 5,
+        "max_event_loss_db": 3.147,
+        "max_reflectance_db": -48.4,
+        "event_position_m": 4774.7,
+        "event_type": "bad_splice"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,15 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F019",
+      "fiber_length_km": 2.64,
+      "n_measurements": 94,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-04-06T03:00:00",
+      "baseline_loss_db": 1.4435,
+      "last": {
+        "timestamp": "2026-04-06T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 27.2,
+        "total_loss_db": 4.633,
+        "delta_loss_db": 3.1895,
+        "n_events": 6,
+        "max_event_loss_db": 3.165,
+        "max_reflectance_db": -50.3,
+        "event_position_m": 939.5,
+        "event_type": "bending_event"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,17 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F086",
+      "fiber_length_km": 17.12,
+      "n_measurements": 22,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-01-23T03:00:00",
+      "baseline_loss_db": 5.979,
+      "last": {
+        "timestamp": "2026-01-23T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 28.1,
+        "total_loss_db": 9.148,
+        "delta_loss_db": 3.1689999999999996,
+        "n_events": 6,
+        "max_event_loss_db": 3.379,
+        "max_reflectance_db": -24.8,
+        "event_position_m": 15131.0,
+        "event_type": "dirty_connector"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,38 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F012",
+      "fiber_length_km": 13.7,
+      "n_measurements": 127,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-05-12T03:00:00",
+      "baseline_loss_db": 4.678,
+      "last": {
+        "timestamp": "2026-05-12T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 14.9,
+        "total_loss_db": 7.84,
+        "delta_loss_db": 3.162,
+        "n_events": 6,
+        "max_event_loss_db": 3.256,
+        "max_reflectance_db": -45.4,
+        "event_position_m": 6393.2,
+        "event_type": "bad_splice"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,26 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F026",
+      "fiber_length_km": 5.08,
+      "n_measurements": 159,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-18T03:00:00",
+      "baseline_loss_db": 2.281,
+      "last": {
+        "timestamp": "2026-06-18T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 15.8,
+        "total_loss_db": 5.439,
+        "delta_loss_db": 3.158,
+        "n_events": 8,
+        "max_event_loss_db": 3.209,
+        "max_reflectance_db": -25.0,
+        "event_position_m": 1625.4,
+        "event_type": "dirty_connector"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,21 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F139",
+      "fiber_length_km": 24.51,
+      "n_measurements": 169,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-25T03:00:00",
+      "baseline_loss_db": 7.526999999999999,
+      "last": {
+        "timestamp": "2026-06-25T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 22.8,
+        "total_loss_db": 10.68,
+        "delta_loss_db": 3.1530000000000005,
+        "n_events": 6,
+        "max_event_loss_db": 3.066,
+        "max_reflectance_db": -44.4,
+        "event_position_m": 8020.0,
+        "event_type": "bending_event"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,07 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F159",
+      "fiber_length_km": 17.18,
+      "n_measurements": 86,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-03-28T03:00:00",
+      "baseline_loss_db": 5.251,
+      "last": {
+        "timestamp": "2026-03-28T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 26.1,
+        "total_loss_db": 8.401,
+        "delta_loss_db": 3.1499999999999995,
+        "n_events": 5,
+        "max_event_loss_db": 3.121,
+        "max_reflectance_db": -46.8,
+        "event_position_m": 10840.3,
+        "event_type": "bad_splice"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,12 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F092",
+      "fiber_length_km": 3.65,
+      "n_measurements": 87,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-03-31T03:00:00",
+      "baseline_loss_db": 1.3295,
+      "last": {
+        "timestamp": "2026-03-31T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 26.0,
+        "total_loss_db": 4.478,
+        "delta_loss_db": 3.1485,
+        "n_events": 4,
+        "max_event_loss_db": 3.212,
+        "max_reflectance_db": -47.1,
+        "event_position_m": 2648.8,
+        "event_type": "bad_splice"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,21 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F188",
+      "fiber_length_km": 3.76,
+      "n_measurements": 156,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-11T03:00:00",
+      "baseline_loss_db": 1.6855,
+      "last": {
+        "timestamp": "2026-06-11T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 26.3,
+        "total_loss_db": 4.828,
+        "delta_loss_db": 3.1425,
+        "n_events": 5,
+        "max_event_loss_db": 3.005,
+        "max_reflectance_db": -25.6,
+        "event_position_m": 2430.1,
+        "event_type": "dirty_connector"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,00 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F063",
+      "fiber_length_km": 5.54,
+      "n_measurements": 150,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-01T03:00:00",
+      "baseline_loss_db": 2.3485,
+      "last": {
+        "timestamp": "2026-06-01T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 21.3,
+        "total_loss_db": 5.479,
+        "delta_loss_db": 3.1305,
+        "n_events": 6,
+        "max_event_loss_db": 3.138,
+        "max_reflectance_db": -47.7,
+        "event_position_m": 5192.4,
+        "event_type": "bending_event"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,14 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F168",
+      "fiber_length_km": 21.58,
+      "n_measurements": 42,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-02-12T03:00:00",
+      "baseline_loss_db": 6.019,
+      "last": {
+        "timestamp": "2026-02-12T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 28.6,
+        "total_loss_db": 9.134,
+        "delta_loss_db": 3.115,
+        "n_events": 6,
+        "max_event_loss_db": 3.082,
+        "max_reflectance_db": -45.8,
+        "event_position_m": 15298.0,
+        "event_type": "bending_event"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,08 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F015",
+      "fiber_length_km": 7.47,
+      "n_measurements": 158,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-12T03:00:00",
+      "baseline_loss_db": 3.0045,
+      "last": {
+        "timestamp": "2026-06-12T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 30.6,
+        "total_loss_db": 6.11,
+        "delta_loss_db": 3.1055,
+        "n_events": 7,
+        "max_event_loss_db": 3.1,
+        "max_reflectance_db": -46.0,
+        "event_position_m": 5738.3,
+        "event_type": "bending_event"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,10 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F192",
+      "fiber_length_km": 3.51,
+      "n_measurements": 78,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-03-21T03:00:00",
+      "baseline_loss_db": 1.66,
+      "last": {
+        "timestamp": "2026-03-21T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 28.9,
+        "total_loss_db": 4.756,
+        "delta_loss_db": 3.096,
+        "n_events": 6,
+        "max_event_loss_db": 3.128,
+        "max_reflectance_db": -48.0,
+        "event_position_m": 1752.7,
+        "event_type": "bending_event"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,13 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F183",
+      "fiber_length_km": 5.3,
+      "n_measurements": 87,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-03-30T03:00:00",
+      "baseline_loss_db": 2.0965,
+      "last": {
+        "timestamp": "2026-03-30T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 29.3,
+        "total_loss_db": 5.187,
+        "delta_loss_db": 3.0905000000000005,
+        "n_events": 6,
+        "max_event_loss_db": 3.086,
+        "max_reflectance_db": -44.2,
+        "event_position_m": 4654.1,
+        "event_type": "bad_splice"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,09 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F157",
+      "fiber_length_km": 24.74,
+      "n_measurements": 172,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-28T03:00:00",
+      "baseline_loss_db": 7.5525,
+      "last": {
+        "timestamp": "2026-06-28T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 26.6,
+        "total_loss_db": 10.641,
+        "delta_loss_db": 3.0885,
+        "n_events": 6,
+        "max_event_loss_db": 2.97,
+        "max_reflectance_db": -45.8,
+        "event_position_m": 3528.5,
+        "event_type": "bending_event"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (2,97 dB) está dentro da tolerância de medição (0,10 dB) do limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F001",
+      "fiber_length_km": 13.29,
+      "n_measurements": 126,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-05-09T03:00:00",
+      "baseline_loss_db": 4.6745,
+      "last": {
+        "timestamp": "2026-05-09T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 25.9,
+        "total_loss_db": 7.761,
+        "delta_loss_db": 3.0865,
+        "n_events": 5,
+        "max_event_loss_db": 3.054,
+        "max_reflectance_db": -25.8,
+        "event_position_m": 3418.7,
+        "event_type": "dirty_connector"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,05 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F083",
+      "fiber_length_km": 19.04,
+      "n_measurements": 157,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-12T03:00:00",
+      "baseline_loss_db": 5.7395,
+      "last": {
+        "timestamp": "2026-06-12T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 16.4,
+        "total_loss_db": 8.815,
+        "delta_loss_db": 3.0755,
+        "n_events": 5,
+        "max_event_loss_db": 3.091,
+        "max_reflectance_db": -24.7,
+        "event_position_m": 6273.4,
+        "event_type": "dirty_connector"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,09 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F193",
+      "fiber_length_km": 7.99,
+      "n_measurements": 121,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-05-04T03:00:00",
+      "baseline_loss_db": 2.9345,
+      "last": {
+        "timestamp": "2026-05-04T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 14.8,
+        "total_loss_db": 6.008,
+        "delta_loss_db": 3.0735,
+        "n_events": 7,
+        "max_event_loss_db": 3.006,
+        "max_reflectance_db": -45.6,
+        "event_position_m": 1780.8,
+        "event_type": "bad_splice"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,01 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F024",
+      "fiber_length_km": 14.31,
+      "n_measurements": 155,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-09T03:00:00",
+      "baseline_loss_db": 4.2605,
+      "last": {
+        "timestamp": "2026-06-09T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 20.4,
+        "total_loss_db": 7.322,
+        "delta_loss_db": 3.0614999999999997,
+        "n_events": 4,
+        "max_event_loss_db": 3.059,
+        "max_reflectance_db": -45.8,
+        "event_position_m": 8862.7,
+        "event_type": "bending_event"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,06 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F093",
+      "fiber_length_km": 2.01,
+      "n_measurements": 119,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-04-29T03:00:00",
+      "baseline_loss_db": 1.4435,
+      "last": {
+        "timestamp": "2026-04-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 14.9,
+        "total_loss_db": 4.498,
+        "delta_loss_db": 3.0545,
+        "n_events": 8,
+        "max_event_loss_db": 3.198,
+        "max_reflectance_db": -46.7,
+        "event_position_m": 610.1,
+        "event_type": "bending_event"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,20 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F164",
+      "fiber_length_km": 4.15,
+      "n_measurements": 88,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-03-31T03:00:00",
+      "baseline_loss_db": 1.5074999999999998,
+      "last": {
+        "timestamp": "2026-03-31T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 27.6,
+        "total_loss_db": 4.548,
+        "delta_loss_db": 3.0405,
+        "n_events": 4,
+        "max_event_loss_db": 2.997,
+        "max_reflectance_db": -50.0,
+        "event_position_m": 2033.6,
+        "event_type": "bad_splice"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,00 dB) está dentro da tolerância de medição (0,10 dB) do limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F030",
+      "fiber_length_km": 2.98,
+      "n_measurements": 118,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-04-29T03:00:00",
+      "baseline_loss_db": 1.7280000000000002,
+      "last": {
+        "timestamp": "2026-04-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 19.6,
+        "total_loss_db": 4.767,
+        "delta_loss_db": 3.039,
+        "n_events": 7,
+        "max_event_loss_db": 3.092,
+        "max_reflectance_db": -23.8,
+        "event_position_m": 1346.6,
+        "event_type": "dirty_connector"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,09 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F151",
+      "fiber_length_km": 24.71,
+      "n_measurements": 136,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-05-22T03:00:00",
+      "baseline_loss_db": 7.7955,
+      "last": {
+        "timestamp": "2026-05-22T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 24.0,
+        "total_loss_db": 10.83,
+        "delta_loss_db": 3.0345000000000004,
+        "n_events": 4,
+        "max_event_loss_db": 3.062,
+        "max_reflectance_db": -47.3,
+        "event_position_m": 21849.1,
+        "event_type": "bad_splice"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,06 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F039",
+      "fiber_length_km": 8.86,
+      "n_measurements": 126,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-05-07T03:00:00",
+      "baseline_loss_db": 2.7474999999999996,
+      "last": {
+        "timestamp": "2026-05-07T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 21.4,
+        "total_loss_db": 5.781,
+        "delta_loss_db": 3.0335,
+        "n_events": 3,
+        "max_event_loss_db": 2.957,
+        "max_reflectance_db": -48.7,
+        "event_position_m": 6904.0,
+        "event_type": "bad_splice"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (2,96 dB) está dentro da tolerância de medição (0,10 dB) do limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F127",
+      "fiber_length_km": 4.64,
+      "n_measurements": 94,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-04-05T03:00:00",
+      "baseline_loss_db": 1.9935,
+      "last": {
+        "timestamp": "2026-04-05T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 19.0,
+        "total_loss_db": 5.027,
+        "delta_loss_db": 3.0335,
+        "n_events": 4,
+        "max_event_loss_db": 3.051,
+        "max_reflectance_db": -47.7,
+        "event_position_m": 4333.7,
+        "event_type": "bad_splice"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,05 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F008",
+      "fiber_length_km": 4.76,
+      "n_measurements": 107,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-04-19T03:00:00",
+      "baseline_loss_db": 2.1959999999999997,
+      "last": {
+        "timestamp": "2026-04-19T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 26.8,
+        "total_loss_db": 5.225,
+        "delta_loss_db": 3.029,
+        "n_events": 8,
+        "max_event_loss_db": 3.09,
+        "max_reflectance_db": -46.6,
+        "event_position_m": 4432.5,
+        "event_type": "bad_splice"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,09 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F130",
+      "fiber_length_km": 5.83,
+      "n_measurements": 68,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-03-14T03:00:00",
+      "baseline_loss_db": 2.2350000000000003,
+      "last": {
+        "timestamp": "2026-03-14T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 22.5,
+        "total_loss_db": 5.26,
+        "delta_loss_db": 3.0249999999999995,
+        "n_events": 4,
+        "max_event_loss_db": 3.044,
+        "max_reflectance_db": -24.6,
+        "event_position_m": 2193.2,
+        "event_type": "dirty_connector"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,04 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F200",
+      "fiber_length_km": 12.39,
+      "n_measurements": 126,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-05-10T03:00:00",
+      "baseline_loss_db": 4.057,
+      "last": {
+        "timestamp": "2026-05-10T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 26.3,
+        "total_loss_db": 7.076,
+        "delta_loss_db": 3.0189999999999992,
+        "n_events": 4,
+        "max_event_loss_db": 3.063,
+        "max_reflectance_db": -46.7,
+        "event_position_m": 10487.4,
+        "event_type": "bending_event"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,06 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F155",
+      "fiber_length_km": 23.17,
+      "n_measurements": 99,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-04-11T03:00:00",
+      "baseline_loss_db": 6.4565,
+      "last": {
+        "timestamp": "2026-04-11T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 19.7,
+        "total_loss_db": 9.473,
+        "delta_loss_db": 3.0165000000000006,
+        "n_events": 6,
+        "max_event_loss_db": 2.996,
+        "max_reflectance_db": -25.5,
+        "event_position_m": 14487.1,
+        "event_type": "dirty_connector"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,00 dB) está dentro da tolerância de medição (0,10 dB) do limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F124",
+      "fiber_length_km": 21.79,
+      "n_measurements": 26,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-01-26T03:00:00",
+      "baseline_loss_db": 6.4975000000000005,
+      "last": {
+        "timestamp": "2026-01-26T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 17.0,
+        "total_loss_db": 9.481,
+        "delta_loss_db": 2.9834999999999994,
+        "n_events": 5,
+        "max_event_loss_db": 3.091,
+        "max_reflectance_db": -48.5,
+        "event_position_m": 10713.6,
+        "event_type": "bad_splice"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,09 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F057",
+      "fiber_length_km": 2.59,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 1.2694999999999999,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 20.1,
+        "total_loss_db": 4.237,
+        "delta_loss_db": 2.9675000000000002,
+        "n_events": 4,
+        "max_event_loss_db": 2.959,
+        "max_reflectance_db": -49.9,
+        "event_position_m": 2265.9,
+        "event_type": "bad_splice"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (2,96 dB) está dentro da tolerância de medição (0,10 dB) do limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F148",
+      "fiber_length_km": 5.62,
+      "n_measurements": 105,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-04-17T03:00:00",
+      "baseline_loss_db": 2.514,
+      "last": {
+        "timestamp": "2026-04-17T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 16.5,
+        "total_loss_db": 5.472,
+        "delta_loss_db": 2.9580000000000006,
+        "n_events": 6,
+        "max_event_loss_db": 3.042,
+        "max_reflectance_db": -25.7,
+        "event_position_m": 2237.3,
+        "event_type": "dirty_connector"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,04 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F082",
+      "fiber_length_km": 3.85,
+      "n_measurements": 153,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-09T03:00:00",
+      "baseline_loss_db": 1.8210000000000002,
+      "last": {
+        "timestamp": "2026-06-09T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 15.2,
+        "total_loss_db": 4.764,
+        "delta_loss_db": 2.943,
+        "n_events": 5,
+        "max_event_loss_db": 3.106,
+        "max_reflectance_db": -49.2,
+        "event_position_m": 2571.6,
+        "event_type": "bending_event"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (3,11 dB) atingiu o limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F181",
+      "fiber_length_km": 14.82,
+      "n_measurements": 89,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-04-03T03:00:00",
+      "baseline_loss_db": 4.8225,
+      "last": {
+        "timestamp": "2026-04-03T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 17.1,
+        "total_loss_db": 7.702,
+        "delta_loss_db": 2.8795,
+        "n_events": 4,
+        "max_event_loss_db": 2.912,
+        "max_reflectance_db": -52.6,
+        "event_position_m": 10556.6,
+        "event_type": "bad_splice"
+      },
+      "risk": {
+        "score": 1.0,
+        "level": "failed",
+        "method": "rules",
+        "horizon_days": 7,
+        "reasons": [
+          "A perda do evento (2,91 dB) está dentro da tolerância de medição (0,10 dB) do limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F120",
+      "fiber_length_km": 4.21,
+      "n_measurements": 172,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 1.5995,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 16.8,
+        "total_loss_db": 4.046,
+        "delta_loss_db": 2.4465000000000003,
+        "n_events": 3,
+        "max_event_loss_db": 2.424,
+        "max_reflectance_db": -31.1,
+        "event_position_m": 2041.4,
+        "event_type": "dirty_connector"
+      },
+      "risk": {
+        "score": 0.672,
+        "level": "high",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 67% de probabilidade de falha nos próximos 7 dias.",
+          "A perda sobe 0,097 dB/dia e deve atingir o limite de falha (3,0 dB) em cerca de 6 dias.",
+          "Perda do evento em 2,42 dB, perto do limite de falha (3,0 dB)."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F162",
+      "fiber_length_km": 13.97,
+      "n_measurements": 175,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 4.596,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 17.3,
+        "total_loss_db": 7.281,
+        "delta_loss_db": 2.6849999999999996,
+        "n_events": 5,
+        "max_event_loss_db": 2.656,
+        "max_reflectance_db": -28.1,
+        "event_position_m": 6384.4,
+        "event_type": "dirty_connector"
+      },
+      "risk": {
+        "score": 0.619,
+        "level": "high",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 62% de probabilidade de falha nos próximos 7 dias.",
+          "A perda do evento (1,93 dB) está a subir 0,096 dB/dia.",
+          "Mantendo o ritmo, atinge o limite de falha em cerca de 11 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F111",
+      "fiber_length_km": 16.68,
+      "n_measurements": 175,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 5.4190000000000005,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 27.0,
+        "total_loss_db": 7.64,
+        "delta_loss_db": 2.220999999999999,
+        "n_events": 7,
+        "max_event_loss_db": 2.255,
+        "max_reflectance_db": -45.6,
+        "event_position_m": 4243.9,
+        "event_type": "bad_splice"
+      },
+      "risk": {
+        "score": 0.619,
+        "level": "high",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 62% de probabilidade de falha nos próximos 7 dias.",
+          "Os limiares fixos ainda não indicam risco; o modelo identificou um padrão de degradação nas últimas medições."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F145",
+      "fiber_length_km": 21.13,
+      "n_measurements": 177,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 6.482,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 23.9,
+        "total_loss_db": 9.365,
+        "delta_loss_db": 2.883,
+        "n_events": 6,
+        "max_event_loss_db": 2.883,
+        "max_reflectance_db": -46.2,
+        "event_position_m": 14970.5,
+        "event_type": "bad_splice"
+      },
+      "risk": {
+        "score": 0.244,
+        "level": "medium",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 24% de probabilidade de falha nos próximos 7 dias.",
+          "Os limiares fixos ainda não indicam risco; o modelo identificou um padrão de degradação nas últimas medições."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F045",
+      "fiber_length_km": 5.55,
+      "n_measurements": 173,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 2.1435,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 27.7,
+        "total_loss_db": 4.669,
+        "delta_loss_db": 2.5254999999999996,
+        "n_events": 6,
+        "max_event_loss_db": 2.401,
+        "max_reflectance_db": -49.7,
+        "event_position_m": 2803.7,
+        "event_type": "bad_splice"
+      },
+      "risk": {
+        "score": 0.176,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 18% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F056",
+      "fiber_length_km": 7.34,
+      "n_measurements": 171,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 2.9204999999999997,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 23.0,
+        "total_loss_db": 4.703,
+        "delta_loss_db": 1.7825000000000006,
+        "n_events": 5,
+        "max_event_loss_db": 1.881,
+        "max_reflectance_db": -46.2,
+        "event_position_m": 6627.5,
+        "event_type": "bending_event"
+      },
+      "risk": {
+        "score": 0.176,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 18% de probabilidade de falha nos próximos 7 dias.",
+          "A perda do evento (1,68 dB) está a subir 0,090 dB/dia.",
+          "Mantendo o ritmo, atinge o limite de falha em cerca de 15 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F136",
+      "fiber_length_km": 7.53,
+      "n_measurements": 177,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 2.862,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 21.4,
+        "total_loss_db": 4.609,
+        "delta_loss_db": 1.7469999999999999,
+        "n_events": 6,
+        "max_event_loss_db": 1.688,
+        "max_reflectance_db": -47.1,
+        "event_position_m": 6188.2,
+        "event_type": "bad_splice"
+      },
+      "risk": {
+        "score": 0.045,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 5% de probabilidade de falha nos próximos 7 dias.",
+          "A perda do evento (0,92 dB) está a subir 0,081 dB/dia."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F144",
+      "fiber_length_km": 8.16,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 2.479,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 17.1,
+        "total_loss_db": 2.406,
+        "delta_loss_db": -0.07299999999999995,
+        "n_events": 4,
+        "max_event_loss_db": 0.257,
+        "max_reflectance_db": -48.6,
+        "event_position_m": 232.7,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.041,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 4% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F149",
+      "fiber_length_km": 22.95,
+      "n_measurements": 176,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 6.829000000000001,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 24.2,
+        "total_loss_db": 6.966,
+        "delta_loss_db": 0.13699999999999957,
+        "n_events": 7,
+        "max_event_loss_db": 0.239,
+        "max_reflectance_db": -48.3,
+        "event_position_m": 13224.0,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.029,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 3% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F079",
+      "fiber_length_km": 5.06,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 2.092,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 18.2,
+        "total_loss_db": 2.068,
+        "delta_loss_db": -0.02400000000000002,
+        "n_events": 5,
+        "max_event_loss_db": 0.231,
+        "max_reflectance_db": -46.0,
+        "event_position_m": 2509.7,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.013,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 1% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F046",
+      "fiber_length_km": 21.82,
+      "n_measurements": 170,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 6.4055,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 21.9,
+        "total_loss_db": 6.386,
+        "delta_loss_db": -0.01949999999999985,
+        "n_events": 5,
+        "max_event_loss_db": 0.172,
+        "max_reflectance_db": -46.9,
+        "event_position_m": 15971.1,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.005,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 1% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F042",
+      "fiber_length_km": 12.72,
+      "n_measurements": 175,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 4.2645,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 28.8,
+        "total_loss_db": 4.185,
+        "delta_loss_db": -0.07950000000000035,
+        "n_events": 6,
+        "max_event_loss_db": 0.175,
+        "max_reflectance_db": -46.5,
+        "event_position_m": 8163.4,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.005,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 1% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F002",
+      "fiber_length_km": 8.41,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 3.4295,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 14.6,
+        "total_loss_db": 3.3,
+        "delta_loss_db": -0.12950000000000017,
+        "n_events": 6,
+        "max_event_loss_db": 0.244,
+        "max_reflectance_db": -49.6,
+        "event_position_m": 2365.9,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.005,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 1% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F131",
+      "fiber_length_km": 17.41,
+      "n_measurements": 172,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 5.6915,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 30.2,
+        "total_loss_db": 7.288,
+        "delta_loss_db": 1.5965000000000007,
+        "n_events": 6,
+        "max_event_loss_db": 1.719,
+        "max_reflectance_db": -49.7,
+        "event_position_m": 8054.7,
+        "event_type": "bending_event"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias.",
+          "A perda do evento (1,44 dB) está a subir 0,041 dB/dia."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F098",
+      "fiber_length_km": 12.55,
+      "n_measurements": 175,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 4.1305,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 18.8,
+        "total_loss_db": 5.552,
+        "delta_loss_db": 1.4215,
+        "n_events": 7,
+        "max_event_loss_db": 1.386,
+        "max_reflectance_db": -46.0,
+        "event_position_m": 7957.7,
+        "event_type": "bending_event"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias.",
+          "A perda do evento (1,30 dB) está a subir 0,041 dB/dia."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F055",
+      "fiber_length_km": 6.03,
+      "n_measurements": 177,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 2.4525,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 23.8,
+        "total_loss_db": 3.623,
+        "delta_loss_db": 1.1705,
+        "n_events": 6,
+        "max_event_loss_db": 1.124,
+        "max_reflectance_db": -44.8,
+        "event_position_m": 4962.2,
+        "event_type": "fiber_tapping"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F009",
+      "fiber_length_km": 24.6,
+      "n_measurements": 170,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 7.401,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 28.6,
+        "total_loss_db": 8.556,
+        "delta_loss_db": 1.1549999999999994,
+        "n_events": 6,
+        "max_event_loss_db": 1.166,
+        "max_reflectance_db": -44.7,
+        "event_position_m": 5785.5,
+        "event_type": "bending_event"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias.",
+          "A perda do evento (1,09 dB) está a subir 0,069 dB/dia."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F154",
+      "fiber_length_km": 3.52,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 1.4344999999999999,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 28.7,
+        "total_loss_db": 2.43,
+        "delta_loss_db": 0.9955000000000003,
+        "n_events": 4,
+        "max_event_loss_db": 1.054,
+        "max_reflectance_db": -46.6,
+        "event_position_m": 2586.3,
+        "event_type": "fiber_tapping"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F033",
+      "fiber_length_km": 14.82,
+      "n_measurements": 176,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 4.497,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 30.2,
+        "total_loss_db": 5.454,
+        "delta_loss_db": 0.9569999999999999,
+        "n_events": 4,
+        "max_event_loss_db": 0.971,
+        "max_reflectance_db": -47.9,
+        "event_position_m": 8094.1,
+        "event_type": "fiber_tapping"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F116",
+      "fiber_length_km": 12.13,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 4.46,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 22.1,
+        "total_loss_db": 5.388,
+        "delta_loss_db": 0.9279999999999999,
+        "n_events": 7,
+        "max_event_loss_db": 0.925,
+        "max_reflectance_db": -44.8,
+        "event_position_m": 3190.8,
+        "event_type": "fiber_tapping"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F153",
+      "fiber_length_km": 5.01,
+      "n_measurements": 171,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 1.9035,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 17.7,
+        "total_loss_db": 2.708,
+        "delta_loss_db": 0.8045000000000002,
+        "n_events": 5,
+        "max_event_loss_db": 0.949,
+        "max_reflectance_db": -43.6,
+        "event_position_m": 4188.5,
+        "event_type": "dirty_connector"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias.",
+          "A perda do evento (0,92 dB) está a subir 0,038 dB/dia."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F066",
+      "fiber_length_km": 20.62,
+      "n_measurements": 177,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 6.7475000000000005,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 21.1,
+        "total_loss_db": 7.502,
+        "delta_loss_db": 0.7544999999999993,
+        "n_events": 7,
+        "max_event_loss_db": 0.836,
+        "max_reflectance_db": -45.1,
+        "event_position_m": 17625.7,
+        "event_type": "fiber_tapping"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F013",
+      "fiber_length_km": 19.61,
+      "n_measurements": 178,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 6.819,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 18.2,
+        "total_loss_db": 7.559,
+        "delta_loss_db": 0.7400000000000002,
+        "n_events": 7,
+        "max_event_loss_db": 0.878,
+        "max_reflectance_db": -45.6,
+        "event_position_m": 5958.7,
+        "event_type": "fiber_tapping"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F047",
+      "fiber_length_km": 16.72,
+      "n_measurements": 173,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 4.963,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 28.8,
+        "total_loss_db": 5.649,
+        "delta_loss_db": 0.6859999999999999,
+        "n_events": 5,
+        "max_event_loss_db": 0.674,
+        "max_reflectance_db": -45.6,
+        "event_position_m": 5542.9,
+        "event_type": "fiber_tapping"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F167",
+      "fiber_length_km": 15.58,
+      "n_measurements": 173,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 5.2065,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 18.0,
+        "total_loss_db": 5.859,
+        "delta_loss_db": 0.6524999999999999,
+        "n_events": 7,
+        "max_event_loss_db": 0.636,
+        "max_reflectance_db": -44.5,
+        "event_position_m": 7759.3,
+        "event_type": "fiber_tapping"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F180",
+      "fiber_length_km": 3.98,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 1.718,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 22.2,
+        "total_loss_db": 2.163,
+        "delta_loss_db": 0.44499999999999984,
+        "n_events": 5,
+        "max_event_loss_db": 0.375,
+        "max_reflectance_db": -49.9,
+        "event_position_m": 2023.0,
+        "event_type": "fiber_tapping"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F099",
+      "fiber_length_km": 6.19,
+      "n_measurements": 178,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 2.4699999999999998,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 20.4,
+        "total_loss_db": 2.871,
+        "delta_loss_db": 0.40100000000000025,
+        "n_events": 5,
+        "max_event_loss_db": 0.413,
+        "max_reflectance_db": -45.6,
+        "event_position_m": 4023.8,
+        "event_type": "fiber_tapping"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F070",
+      "fiber_length_km": 19.89,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 5.744,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 19.1,
+        "total_loss_db": 5.889,
+        "delta_loss_db": 0.14500000000000046,
+        "n_events": 3,
+        "max_event_loss_db": 0.272,
+        "max_reflectance_db": -44.8,
+        "event_position_m": 2462.5,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F123",
+      "fiber_length_km": 19.28,
+      "n_measurements": 176,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 6.3260000000000005,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 18.1,
+        "total_loss_db": 6.458,
+        "delta_loss_db": 0.13199999999999967,
+        "n_events": 9,
+        "max_event_loss_db": 0.681,
+        "max_reflectance_db": -46.2,
+        "event_position_m": 15747.2,
+        "event_type": "bad_splice"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F165",
+      "fiber_length_km": 14.76,
+      "n_measurements": 176,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 5.002,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 15.7,
+        "total_loss_db": 5.13,
+        "delta_loss_db": 0.1280000000000001,
+        "n_events": 6,
+        "max_event_loss_db": 0.236,
+        "max_reflectance_db": -46.9,
+        "event_position_m": 6690.6,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F122",
+      "fiber_length_km": 7.75,
+      "n_measurements": 176,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 3.5935,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 18.6,
+        "total_loss_db": 3.721,
+        "delta_loss_db": 0.12749999999999995,
+        "n_events": 4,
+        "max_event_loss_db": 0.666,
+        "max_reflectance_db": -34.4,
+        "event_position_m": 721.2,
+        "event_type": "dirty_connector"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F054",
+      "fiber_length_km": 20.87,
+      "n_measurements": 180,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 5.949,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 25.7,
+        "total_loss_db": 6.07,
+        "delta_loss_db": 0.12100000000000044,
+        "n_events": 4,
+        "max_event_loss_db": 0.22,
+        "max_reflectance_db": -47.1,
+        "event_position_m": 10190.7,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F080",
+      "fiber_length_km": 14.61,
+      "n_measurements": 176,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 5.3705,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 15.3,
+        "total_loss_db": 5.487,
+        "delta_loss_db": 0.11650000000000027,
+        "n_events": 6,
+        "max_event_loss_db": 0.667,
+        "max_reflectance_db": -35.3,
+        "event_position_m": 12563.1,
+        "event_type": "dirty_connector"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F040",
+      "fiber_length_km": 9.31,
+      "n_measurements": 175,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 3.4885,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 18.2,
+        "total_loss_db": 3.605,
+        "delta_loss_db": 0.11649999999999983,
+        "n_events": 4,
+        "max_event_loss_db": 0.596,
+        "max_reflectance_db": -34.4,
+        "event_position_m": 678.6,
+        "event_type": "dirty_connector"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F065",
+      "fiber_length_km": 6.8,
+      "n_measurements": 178,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 2.4245,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 16.5,
+        "total_loss_db": 2.526,
+        "delta_loss_db": 0.1014999999999997,
+        "n_events": 3,
+        "max_event_loss_db": 0.28,
+        "max_reflectance_db": -46.7,
+        "event_position_m": 4598.4,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F043",
+      "fiber_length_km": 5.44,
+      "n_measurements": 179,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 2.254,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 25.2,
+        "total_loss_db": 2.355,
+        "delta_loss_db": 0.10099999999999998,
+        "n_events": 6,
+        "max_event_loss_db": 0.254,
+        "max_reflectance_db": -45.2,
+        "event_position_m": 2982.9,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F166",
+      "fiber_length_km": 23.11,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-02T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 7.2265,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 29.1,
+        "total_loss_db": 7.324,
+        "delta_loss_db": 0.09750000000000014,
+        "n_events": 4,
+        "max_event_loss_db": 0.217,
+        "max_reflectance_db": -49.3,
+        "event_position_m": 6502.8,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F014",
+      "fiber_length_km": 22.95,
+      "n_measurements": 175,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 7.1585,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 19.5,
+        "total_loss_db": 7.252,
+        "delta_loss_db": 0.0934999999999997,
+        "n_events": 3,
+        "max_event_loss_db": 0.158,
+        "max_reflectance_db": -50.5,
+        "event_position_m": 21174.5,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F087",
+      "fiber_length_km": 6.56,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 2.782,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 17.6,
+        "total_loss_db": 2.865,
+        "delta_loss_db": 0.08300000000000018,
+        "n_events": 5,
+        "max_event_loss_db": 0.215,
+        "max_reflectance_db": -47.6,
+        "event_position_m": 5429.5,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F059",
+      "fiber_length_km": 6.92,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 2.6574999999999998,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 14.4,
+        "total_loss_db": 2.74,
+        "delta_loss_db": 0.08250000000000046,
+        "n_events": 5,
+        "max_event_loss_db": 0.272,
+        "max_reflectance_db": -46.5,
+        "event_position_m": 898.1,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F105",
+      "fiber_length_km": 7.66,
+      "n_measurements": 173,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 2.6405000000000003,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 23.8,
+        "total_loss_db": 2.723,
+        "delta_loss_db": 0.08249999999999957,
+        "n_events": 2,
+        "max_event_loss_db": 0.241,
+        "max_reflectance_db": -48.5,
+        "event_position_m": 4144.7,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F189",
+      "fiber_length_km": 21.56,
+      "n_measurements": 175,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 6.4605,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 23.1,
+        "total_loss_db": 6.529,
+        "delta_loss_db": 0.06850000000000023,
+        "n_events": 3,
+        "max_event_loss_db": 0.177,
+        "max_reflectance_db": -45.9,
+        "event_position_m": 17779.9,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F003",
+      "fiber_length_km": 5.23,
+      "n_measurements": 176,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 1.7654999999999998,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 21.2,
+        "total_loss_db": 1.831,
+        "delta_loss_db": 0.06550000000000011,
+        "n_events": 2,
+        "max_event_loss_db": 0.122,
+        "max_reflectance_db": -54.5,
+        "event_position_m": 2188.9,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F113",
+      "fiber_length_km": 6.56,
+      "n_measurements": 175,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 2.343,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 17.4,
+        "total_loss_db": 2.406,
+        "delta_loss_db": 0.06300000000000017,
+        "n_events": 4,
+        "max_event_loss_db": 0.301,
+        "max_reflectance_db": -47.2,
+        "event_position_m": 3401.7,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F119",
+      "fiber_length_km": 15.48,
+      "n_measurements": 169,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 5.1155,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 18.6,
+        "total_loss_db": 5.178,
+        "delta_loss_db": 0.0625,
+        "n_events": 5,
+        "max_event_loss_db": 0.307,
+        "max_reflectance_db": -46.2,
+        "event_position_m": 12533.9,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F175",
+      "fiber_length_km": 15.03,
+      "n_measurements": 177,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 4.837,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 21.8,
+        "total_loss_db": 4.898,
+        "delta_loss_db": 0.06099999999999994,
+        "n_events": 4,
+        "max_event_loss_db": 0.248,
+        "max_reflectance_db": -48.1,
+        "event_position_m": 9024.8,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F118",
+      "fiber_length_km": 23.18,
+      "n_measurements": 175,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 7.3025,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 26.9,
+        "total_loss_db": 7.361,
+        "delta_loss_db": 0.05849999999999955,
+        "n_events": 5,
+        "max_event_loss_db": 0.226,
+        "max_reflectance_db": -46.2,
+        "event_position_m": 23059.8,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F032",
+      "fiber_length_km": 2.97,
+      "n_measurements": 179,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 1.6844999999999999,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 25.4,
+        "total_loss_db": 1.741,
+        "delta_loss_db": 0.05650000000000022,
+        "n_events": 3,
+        "max_event_loss_db": 0.515,
+        "max_reflectance_db": -47.1,
+        "event_position_m": 646.3,
+        "event_type": "bending_event"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F112",
+      "fiber_length_km": 18.24,
+      "n_measurements": 178,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 6.093500000000001,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 16.2,
+        "total_loss_db": 6.145,
+        "delta_loss_db": 0.05149999999999899,
+        "n_events": 5,
+        "max_event_loss_db": 0.776,
+        "max_reflectance_db": -47.4,
+        "event_position_m": 13666.9,
+        "event_type": "bad_splice"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F068",
+      "fiber_length_km": 15.41,
+      "n_measurements": 176,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 4.8955,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 21.1,
+        "total_loss_db": 4.946,
+        "delta_loss_db": 0.050499999999999545,
+        "n_events": 4,
+        "max_event_loss_db": 0.27,
+        "max_reflectance_db": -47.1,
+        "event_position_m": 13522.9,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F075",
+      "fiber_length_km": 13.83,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 4.2865,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 21.5,
+        "total_loss_db": 4.334,
+        "delta_loss_db": 0.04749999999999943,
+        "n_events": 3,
+        "max_event_loss_db": 0.15,
+        "max_reflectance_db": -53.3,
+        "event_position_m": 2966.2,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F050",
+      "fiber_length_km": 3.15,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 2.5845000000000002,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 24.6,
+        "total_loss_db": 2.627,
+        "delta_loss_db": 0.04249999999999954,
+        "n_events": 5,
+        "max_event_loss_db": 0.935,
+        "max_reflectance_db": -48.8,
+        "event_position_m": 1115.4,
+        "event_type": "bad_splice"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F158",
+      "fiber_length_km": 15.53,
+      "n_measurements": 177,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 4.818,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 27.3,
+        "total_loss_db": 4.86,
+        "delta_loss_db": 0.0420000000000007,
+        "n_events": 7,
+        "max_event_loss_db": 0.233,
+        "max_reflectance_db": -47.8,
+        "event_position_m": 11831.2,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F067",
+      "fiber_length_km": 10.49,
+      "n_measurements": 175,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 3.0700000000000003,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 27.7,
+        "total_loss_db": 3.111,
+        "delta_loss_db": 0.040999999999999925,
+        "n_events": 3,
+        "max_event_loss_db": 0.19,
+        "max_reflectance_db": -46.4,
+        "event_position_m": 731.4,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F011",
+      "fiber_length_km": 4.11,
+      "n_measurements": 175,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 1.989,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 23.5,
+        "total_loss_db": 2.029,
+        "delta_loss_db": 0.039999999999999813,
+        "n_events": 5,
+        "max_event_loss_db": 0.254,
+        "max_reflectance_db": -49.7,
+        "event_position_m": 2791.5,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F160",
+      "fiber_length_km": 8.07,
+      "n_measurements": 176,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 2.9385,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 28.7,
+        "total_loss_db": 2.978,
+        "delta_loss_db": 0.03950000000000031,
+        "n_events": 5,
+        "max_event_loss_db": 0.219,
+        "max_reflectance_db": -46.7,
+        "event_position_m": 6928.9,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F186",
+      "fiber_length_km": 10.75,
+      "n_measurements": 179,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 3.559,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 30.6,
+        "total_loss_db": 3.596,
+        "delta_loss_db": 0.03699999999999992,
+        "n_events": 3,
+        "max_event_loss_db": 0.171,
+        "max_reflectance_db": -45.8,
+        "event_position_m": 9429.5,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F074",
+      "fiber_length_km": 8.89,
+      "n_measurements": 175,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 3.1755,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 30.3,
+        "total_loss_db": 3.212,
+        "delta_loss_db": 0.0365000000000002,
+        "n_events": 5,
+        "max_event_loss_db": 0.271,
+        "max_reflectance_db": -48.8,
+        "event_position_m": 3058.0,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F117",
+      "fiber_length_km": 6.49,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 2.917,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 17.1,
+        "total_loss_db": 2.951,
+        "delta_loss_db": 0.03400000000000025,
+        "n_events": 4,
+        "max_event_loss_db": 0.717,
+        "max_reflectance_db": -36.4,
+        "event_position_m": 1010.6,
+        "event_type": "dirty_connector"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F187",
+      "fiber_length_km": 3.88,
+      "n_measurements": 167,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-28T03:00:00",
+      "baseline_loss_db": 1.6179999999999999,
+      "last": {
+        "timestamp": "2026-06-28T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 21.5,
+        "total_loss_db": 1.652,
+        "delta_loss_db": 0.03400000000000003,
+        "n_events": 3,
+        "max_event_loss_db": 0.181,
+        "max_reflectance_db": -44.7,
+        "event_position_m": 3307.2,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F178",
+      "fiber_length_km": 21.82,
+      "n_measurements": 173,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 6.438,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 27.5,
+        "total_loss_db": 6.471,
+        "delta_loss_db": 0.03300000000000036,
+        "n_events": 5,
+        "max_event_loss_db": 0.269,
+        "max_reflectance_db": -47.9,
+        "event_position_m": 19471.2,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F061",
+      "fiber_length_km": 11.92,
+      "n_measurements": 176,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 3.5149999999999997,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 26.5,
+        "total_loss_db": 3.547,
+        "delta_loss_db": 0.03200000000000047,
+        "n_events": 3,
+        "max_event_loss_db": 0.195,
+        "max_reflectance_db": -45.7,
+        "event_position_m": 8161.0,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F078",
+      "fiber_length_km": 7.39,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-28T03:00:00",
+      "baseline_loss_db": 2.5715000000000003,
+      "last": {
+        "timestamp": "2026-06-28T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 27.8,
+        "total_loss_db": 2.603,
+        "delta_loss_db": 0.03149999999999986,
+        "n_events": 3,
+        "max_event_loss_db": 0.234,
+        "max_reflectance_db": -46.1,
+        "event_position_m": 7287.8,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F034",
+      "fiber_length_km": 9.65,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 3.1654999999999998,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 22.0,
+        "total_loss_db": 3.195,
+        "delta_loss_db": 0.02950000000000008,
+        "n_events": 7,
+        "max_event_loss_db": 0.231,
+        "max_reflectance_db": -44.7,
+        "event_position_m": 1235.0,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F073",
+      "fiber_length_km": 14.85,
+      "n_measurements": 172,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 4.9,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 17.6,
+        "total_loss_db": 4.929,
+        "delta_loss_db": 0.028999999999999915,
+        "n_events": 4,
+        "max_event_loss_db": 0.278,
+        "max_reflectance_db": -45.4,
+        "event_position_m": 11401.2,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F081",
+      "fiber_length_km": 10.77,
+      "n_measurements": 171,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-28T03:00:00",
+      "baseline_loss_db": 3.793,
+      "last": {
+        "timestamp": "2026-06-28T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 24.0,
+        "total_loss_db": 3.821,
+        "delta_loss_db": 0.028000000000000025,
+        "n_events": 4,
+        "max_event_loss_db": 0.158,
+        "max_reflectance_db": -45.9,
+        "event_position_m": 5440.6,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F104",
+      "fiber_length_km": 9.47,
+      "n_measurements": 175,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 4.3420000000000005,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 30.3,
+        "total_loss_db": 4.37,
+        "delta_loss_db": 0.02799999999999958,
+        "n_events": 6,
+        "max_event_loss_db": 0.857,
+        "max_reflectance_db": -50.6,
+        "event_position_m": 3271.3,
+        "event_type": "bending_event"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F053",
+      "fiber_length_km": 13.71,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 4.301,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 18.0,
+        "total_loss_db": 4.327,
+        "delta_loss_db": 0.0259999999999998,
+        "n_events": 4,
+        "max_event_loss_db": 0.356,
+        "max_reflectance_db": -49.6,
+        "event_position_m": 7597.2,
+        "event_type": "bending_event"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F143",
+      "fiber_length_km": 10.11,
+      "n_measurements": 177,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 3.1285,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 22.5,
+        "total_loss_db": 3.154,
+        "delta_loss_db": 0.025500000000000078,
+        "n_events": 6,
+        "max_event_loss_db": 0.268,
+        "max_reflectance_db": -46.2,
+        "event_position_m": 7913.7,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F156",
+      "fiber_length_km": 2.38,
+      "n_measurements": 176,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 1.1795,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 28.1,
+        "total_loss_db": 1.203,
+        "delta_loss_db": 0.023500000000000076,
+        "n_events": 4,
+        "max_event_loss_db": 0.218,
+        "max_reflectance_db": -48.1,
+        "event_position_m": 1794.8,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F185",
+      "fiber_length_km": 10.14,
+      "n_measurements": 175,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 3.2615,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 26.0,
+        "total_loss_db": 3.281,
+        "delta_loss_db": 0.019500000000000295,
+        "n_events": 5,
+        "max_event_loss_db": 0.224,
+        "max_reflectance_db": -49.1,
+        "event_position_m": 1777.4,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F062",
+      "fiber_length_km": 16.12,
+      "n_measurements": 177,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 5.532,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 26.1,
+        "total_loss_db": 5.549,
+        "delta_loss_db": 0.017000000000000348,
+        "n_events": 6,
+        "max_event_loss_db": 0.278,
+        "max_reflectance_db": -47.6,
+        "event_position_m": 3103.5,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F091",
+      "fiber_length_km": 3.96,
+      "n_measurements": 171,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 2.1075,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 25.7,
+        "total_loss_db": 2.123,
+        "delta_loss_db": 0.015500000000000291,
+        "n_events": 7,
+        "max_event_loss_db": 0.218,
+        "max_reflectance_db": -44.9,
+        "event_position_m": 2255.7,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F132",
+      "fiber_length_km": 8.86,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 3.1905,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 17.4,
+        "total_loss_db": 3.204,
+        "delta_loss_db": 0.013500000000000068,
+        "n_events": 4,
+        "max_event_loss_db": 0.264,
+        "max_reflectance_db": -50.3,
+        "event_position_m": 5970.6,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F173",
+      "fiber_length_km": 18.2,
+      "n_measurements": 175,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 5.6035,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 24.9,
+        "total_loss_db": 5.617,
+        "delta_loss_db": 0.013499999999999623,
+        "n_events": 4,
+        "max_event_loss_db": 0.222,
+        "max_reflectance_db": -50.4,
+        "event_position_m": 9177.7,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F085",
+      "fiber_length_km": 19.55,
+      "n_measurements": 177,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 6.249499999999999,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 24.3,
+        "total_loss_db": 6.258,
+        "delta_loss_db": 0.008500000000000618,
+        "n_events": 4,
+        "max_event_loss_db": 0.203,
+        "max_reflectance_db": -45.2,
+        "event_position_m": 6033.9,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F169",
+      "fiber_length_km": 14.66,
+      "n_measurements": 176,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-28T03:00:00",
+      "baseline_loss_db": 4.629,
+      "last": {
+        "timestamp": "2026-06-28T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 24.7,
+        "total_loss_db": 4.636,
+        "delta_loss_db": 0.007000000000000561,
+        "n_events": 3,
+        "max_event_loss_db": 0.139,
+        "max_reflectance_db": -48.5,
+        "event_position_m": 12489.0,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F191",
+      "fiber_length_km": 24.17,
+      "n_measurements": 168,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 7.713,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 25.8,
+        "total_loss_db": 7.72,
+        "delta_loss_db": 0.006999999999999673,
+        "n_events": 6,
+        "max_event_loss_db": 0.276,
+        "max_reflectance_db": -46.3,
+        "event_position_m": 10107.5,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F179",
+      "fiber_length_km": 14.13,
+      "n_measurements": 176,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 4.3695,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 22.3,
+        "total_loss_db": 4.376,
+        "delta_loss_db": 0.00649999999999995,
+        "n_events": 3,
+        "max_event_loss_db": 0.233,
+        "max_reflectance_db": -51.6,
+        "event_position_m": 7583.6,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F163",
+      "fiber_length_km": 3.74,
+      "n_measurements": 175,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 1.8325,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 29.4,
+        "total_loss_db": 1.837,
+        "delta_loss_db": 0.0044999999999999485,
+        "n_events": 5,
+        "max_event_loss_db": 0.245,
+        "max_reflectance_db": -45.8,
+        "event_position_m": 454.4,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F106",
+      "fiber_length_km": 18.04,
+      "n_measurements": 172,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 5.1129999999999995,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 22.1,
+        "total_loss_db": 5.116,
+        "delta_loss_db": 0.0030000000000001137,
+        "n_events": 3,
+        "max_event_loss_db": 0.239,
+        "max_reflectance_db": -52.3,
+        "event_position_m": 11191.1,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F035",
+      "fiber_length_km": 18.89,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 5.6135,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 27.5,
+        "total_loss_db": 5.613,
+        "delta_loss_db": -0.0004999999999997229,
+        "n_events": 4,
+        "max_event_loss_db": 0.217,
+        "max_reflectance_db": -48.3,
+        "event_position_m": 14380.9,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F036",
+      "fiber_length_km": 20.52,
+      "n_measurements": 175,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-28T03:00:00",
+      "baseline_loss_db": 7.508,
+      "last": {
+        "timestamp": "2026-06-28T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 21.8,
+        "total_loss_db": 7.505,
+        "delta_loss_db": -0.0030000000000001137,
+        "n_events": 6,
+        "max_event_loss_db": 0.609,
+        "max_reflectance_db": -45.3,
+        "event_position_m": 19222.5,
+        "event_type": "bad_splice"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F190",
+      "fiber_length_km": 17.57,
+      "n_measurements": 171,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 5.182,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 28.7,
+        "total_loss_db": 5.172,
+        "delta_loss_db": -0.010000000000000675,
+        "n_events": 4,
+        "max_event_loss_db": 0.214,
+        "max_reflectance_db": -46.1,
+        "event_position_m": 9989.3,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F146",
+      "fiber_length_km": 15.5,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 4.8325,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 22.6,
+        "total_loss_db": 4.822,
+        "delta_loss_db": -0.01049999999999951,
+        "n_events": 2,
+        "max_event_loss_db": 0.165,
+        "max_reflectance_db": -44.9,
+        "event_position_m": 13466.2,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F152",
+      "fiber_length_km": 5.63,
+      "n_measurements": 176,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 2.301,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 30.2,
+        "total_loss_db": 2.29,
+        "delta_loss_db": -0.01100000000000012,
+        "n_events": 6,
+        "max_event_loss_db": 0.204,
+        "max_reflectance_db": -48.5,
+        "event_position_m": 944.5,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F125",
+      "fiber_length_km": 17.97,
+      "n_measurements": 173,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 5.1495,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 29.3,
+        "total_loss_db": 5.13,
+        "delta_loss_db": -0.01949999999999985,
+        "n_events": 3,
+        "max_event_loss_db": 0.187,
+        "max_reflectance_db": -44.7,
+        "event_position_m": 4041.4,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F140",
+      "fiber_length_km": 3.15,
+      "n_measurements": 173,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 1.4144999999999999,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 28.4,
+        "total_loss_db": 1.393,
+        "delta_loss_db": -0.021499999999999853,
+        "n_events": 3,
+        "max_event_loss_db": 0.295,
+        "max_reflectance_db": -47.8,
+        "event_position_m": 3131.5,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F135",
+      "fiber_length_km": 10.04,
+      "n_measurements": 176,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 4.3375,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 22.8,
+        "total_loss_db": 4.316,
+        "delta_loss_db": -0.02150000000000052,
+        "n_events": 6,
+        "max_event_loss_db": 0.906,
+        "max_reflectance_db": -48.6,
+        "event_position_m": 3372.1,
+        "event_type": "bending_event"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F077",
+      "fiber_length_km": 17.92,
+      "n_measurements": 172,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 5.538,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 29.0,
+        "total_loss_db": 5.516,
+        "delta_loss_db": -0.02200000000000024,
+        "n_events": 4,
+        "max_event_loss_db": 0.676,
+        "max_reflectance_db": -35.9,
+        "event_position_m": 14904.8,
+        "event_type": "dirty_connector"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F103",
+      "fiber_length_km": 24.62,
+      "n_measurements": 176,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 7.234500000000001,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 31.0,
+        "total_loss_db": 7.211,
+        "delta_loss_db": -0.0235000000000003,
+        "n_events": 6,
+        "max_event_loss_db": 0.23,
+        "max_reflectance_db": -46.4,
+        "event_position_m": 15957.3,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F171",
+      "fiber_length_km": 7.71,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 2.394,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 27.5,
+        "total_loss_db": 2.37,
+        "delta_loss_db": -0.02400000000000002,
+        "n_events": 3,
+        "max_event_loss_db": 0.218,
+        "max_reflectance_db": -51.7,
+        "event_position_m": 615.5,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F102",
+      "fiber_length_km": 19.33,
+      "n_measurements": 176,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 6.795,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 26.3,
+        "total_loss_db": 6.767,
+        "delta_loss_db": -0.02799999999999958,
+        "n_events": 7,
+        "max_event_loss_db": 0.471,
+        "max_reflectance_db": -35.9,
+        "event_position_m": 16736.9,
+        "event_type": "dirty_connector"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F194",
+      "fiber_length_km": 13.04,
+      "n_measurements": 175,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 3.968,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 19.4,
+        "total_loss_db": 3.939,
+        "delta_loss_db": -0.028999999999999915,
+        "n_events": 4,
+        "max_event_loss_db": 0.192,
+        "max_reflectance_db": -46.1,
+        "event_position_m": 10185.3,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F126",
+      "fiber_length_km": 23.6,
+      "n_measurements": 176,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 6.649,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 25.4,
+        "total_loss_db": 6.619,
+        "delta_loss_db": -0.03000000000000025,
+        "n_events": 4,
+        "max_event_loss_db": 0.239,
+        "max_reflectance_db": -50.5,
+        "event_position_m": 19180.8,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F089",
+      "fiber_length_km": 9.07,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 3.563,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 20.7,
+        "total_loss_db": 3.532,
+        "delta_loss_db": -0.03100000000000014,
+        "n_events": 5,
+        "max_event_loss_db": 0.598,
+        "max_reflectance_db": -45.8,
+        "event_position_m": 3803.5,
+        "event_type": "bending_event"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F137",
+      "fiber_length_km": 23.65,
+      "n_measurements": 173,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 7.7985,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 29.3,
+        "total_loss_db": 7.767,
+        "delta_loss_db": -0.03149999999999942,
+        "n_events": 7,
+        "max_event_loss_db": 0.225,
+        "max_reflectance_db": -44.8,
+        "event_position_m": 18372.5,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F010",
+      "fiber_length_km": 18.85,
+      "n_measurements": 177,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 6.0495,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 19.8,
+        "total_loss_db": 6.015,
+        "delta_loss_db": -0.03450000000000042,
+        "n_events": 4,
+        "max_event_loss_db": 0.3,
+        "max_reflectance_db": -45.5,
+        "event_position_m": 4692.8,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F064",
+      "fiber_length_km": 6.89,
+      "n_measurements": 177,
+      "first_timestamp": "2026-01-02T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 2.8655,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 13.4,
+        "total_loss_db": 2.829,
+        "delta_loss_db": -0.036499999999999755,
+        "n_events": 3,
+        "max_event_loss_db": 0.366,
+        "max_reflectance_db": -35.3,
+        "event_position_m": 5842.8,
+        "event_type": "dirty_connector"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F161",
+      "fiber_length_km": 11.12,
+      "n_measurements": 177,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 3.9690000000000003,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 17.9,
+        "total_loss_db": 3.931,
+        "delta_loss_db": -0.038000000000000256,
+        "n_events": 4,
+        "max_event_loss_db": 0.222,
+        "max_reflectance_db": -46.3,
+        "event_position_m": 8584.4,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F184",
+      "fiber_length_km": 5.22,
+      "n_measurements": 177,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 2.286,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 16.6,
+        "total_loss_db": 2.243,
+        "delta_loss_db": -0.04300000000000015,
+        "n_events": 4,
+        "max_event_loss_db": 0.258,
+        "max_reflectance_db": -44.7,
+        "event_position_m": 4566.0,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F048",
+      "fiber_length_km": 20.29,
+      "n_measurements": 179,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 5.8725000000000005,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 26.7,
+        "total_loss_db": 5.829,
+        "delta_loss_db": -0.04350000000000076,
+        "n_events": 4,
+        "max_event_loss_db": 0.169,
+        "max_reflectance_db": -47.6,
+        "event_position_m": 17621.8,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F049",
+      "fiber_length_km": 5.57,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 2.272,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 32.0,
+        "total_loss_db": 2.228,
+        "delta_loss_db": -0.043999999999999595,
+        "n_events": 4,
+        "max_event_loss_db": 0.17,
+        "max_reflectance_db": -44.2,
+        "event_position_m": 5022.0,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F114",
+      "fiber_length_km": 13.92,
+      "n_measurements": 176,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 4.8295,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 20.4,
+        "total_loss_db": 4.784,
+        "delta_loss_db": -0.04550000000000054,
+        "n_events": 5,
+        "max_event_loss_db": 0.258,
+        "max_reflectance_db": -47.7,
+        "event_position_m": 7524.2,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F044",
+      "fiber_length_km": 10.72,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 3.209,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 16.7,
+        "total_loss_db": 3.162,
+        "delta_loss_db": -0.04700000000000015,
+        "n_events": 2,
+        "max_event_loss_db": 0.221,
+        "max_reflectance_db": -47.9,
+        "event_position_m": 9060.5,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F115",
+      "fiber_length_km": 4.96,
+      "n_measurements": 169,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 2.9175,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 18.6,
+        "total_loss_db": 2.866,
+        "delta_loss_db": -0.05149999999999988,
+        "n_events": 6,
+        "max_event_loss_db": 0.827,
+        "max_reflectance_db": -44.9,
+        "event_position_m": 4238.8,
+        "event_type": "bad_splice"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F138",
+      "fiber_length_km": 10.43,
+      "n_measurements": 178,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 3.2165,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 25.6,
+        "total_loss_db": 3.165,
+        "delta_loss_db": -0.05149999999999988,
+        "n_events": 3,
+        "max_event_loss_db": 0.184,
+        "max_reflectance_db": -47.2,
+        "event_position_m": 9859.4,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F150",
+      "fiber_length_km": 5.58,
+      "n_measurements": 175,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 1.9820000000000002,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 20.3,
+        "total_loss_db": 1.93,
+        "delta_loss_db": -0.05200000000000027,
+        "n_events": 3,
+        "max_event_loss_db": 0.21,
+        "max_reflectance_db": -48.7,
+        "event_position_m": 232.4,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F020",
+      "fiber_length_km": 18.63,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 6.128,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 15.8,
+        "total_loss_db": 6.071,
+        "delta_loss_db": -0.057000000000000384,
+        "n_events": 4,
+        "max_event_loss_db": 0.238,
+        "max_reflectance_db": -47.5,
+        "event_position_m": 10437.5,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F021",
+      "fiber_length_km": 19.73,
+      "n_measurements": 176,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 6.0885,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 19.9,
+        "total_loss_db": 6.019,
+        "delta_loss_db": -0.06949999999999967,
+        "n_events": 4,
+        "max_event_loss_db": 0.23,
+        "max_reflectance_db": -46.0,
+        "event_position_m": 4599.0,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F072",
+      "fiber_length_km": 4.89,
+      "n_measurements": 171,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 1.981,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 16.2,
+        "total_loss_db": 1.911,
+        "delta_loss_db": -0.07000000000000006,
+        "n_events": 5,
+        "max_event_loss_db": 0.292,
+        "max_reflectance_db": -46.2,
+        "event_position_m": 1194.5,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F088",
+      "fiber_length_km": 16.93,
+      "n_measurements": 177,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 5.8605,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 19.5,
+        "total_loss_db": 5.789,
+        "delta_loss_db": -0.07150000000000034,
+        "n_events": 6,
+        "max_event_loss_db": 0.176,
+        "max_reflectance_db": -48.8,
+        "event_position_m": 5384.6,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F027",
+      "fiber_length_km": 3.64,
+      "n_measurements": 170,
+      "first_timestamp": "2026-01-02T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 1.5625,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 20.8,
+        "total_loss_db": 1.481,
+        "delta_loss_db": -0.0814999999999999,
+        "n_events": 3,
+        "max_event_loss_db": 0.209,
+        "max_reflectance_db": -47.7,
+        "event_position_m": 1525.9,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F108",
+      "fiber_length_km": 3.18,
+      "n_measurements": 175,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 2.107,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 21.5,
+        "total_loss_db": 2.022,
+        "delta_loss_db": -0.08500000000000041,
+        "n_events": 5,
+        "max_event_loss_db": 0.83,
+        "max_reflectance_db": -49.2,
+        "event_position_m": 1959.2,
+        "event_type": "bad_splice"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F095",
+      "fiber_length_km": 24.83,
+      "n_measurements": 175,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 7.378,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 23.8,
+        "total_loss_db": 7.286,
+        "delta_loss_db": -0.09200000000000053,
+        "n_events": 3,
+        "max_event_loss_db": 0.263,
+        "max_reflectance_db": -47.0,
+        "event_position_m": 23367.0,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F069",
+      "fiber_length_km": 9.59,
+      "n_measurements": 172,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 3.3265000000000002,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 15.6,
+        "total_loss_db": 3.233,
+        "delta_loss_db": -0.09350000000000014,
+        "n_events": 4,
+        "max_event_loss_db": 0.2,
+        "max_reflectance_db": -49.3,
+        "event_position_m": 5068.8,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F147",
+      "fiber_length_km": 11.06,
+      "n_measurements": 170,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 4.829000000000001,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 26.4,
+        "total_loss_db": 4.731,
+        "delta_loss_db": -0.09800000000000075,
+        "n_events": 7,
+        "max_event_loss_db": 0.932,
+        "max_reflectance_db": -49.1,
+        "event_position_m": 3237.2,
+        "event_type": "bad_splice"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F006",
+      "fiber_length_km": 12.53,
+      "n_measurements": 172,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 4.0755,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 13.9,
+        "total_loss_db": 3.974,
+        "delta_loss_db": -0.1014999999999997,
+        "n_events": 2,
+        "max_event_loss_db": 0.256,
+        "max_reflectance_db": -50.5,
+        "event_position_m": 488.2,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F094",
+      "fiber_length_km": 2.27,
+      "n_measurements": 173,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 1.2814999999999999,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 16.1,
+        "total_loss_db": 1.175,
+        "delta_loss_db": -0.10649999999999982,
+        "n_events": 4,
+        "max_event_loss_db": 0.229,
+        "max_reflectance_db": -45.8,
+        "event_position_m": 1311.1,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F058",
+      "fiber_length_km": 17.17,
+      "n_measurements": 177,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 5.9885,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 16.6,
+        "total_loss_db": 5.879,
+        "delta_loss_db": -0.1095000000000006,
+        "n_events": 8,
+        "max_event_loss_db": 0.523,
+        "max_reflectance_db": -46.9,
+        "event_position_m": 15909.8,
+        "event_type": "bad_splice"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F052",
+      "fiber_length_km": 2.94,
+      "n_measurements": 176,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 1.8365,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 19.3,
+        "total_loss_db": 1.726,
+        "delta_loss_db": -0.11050000000000004,
+        "n_events": 4,
+        "max_event_loss_db": 0.642,
+        "max_reflectance_db": -35.1,
+        "event_position_m": 2404.2,
+        "event_type": "dirty_connector"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F134",
+      "fiber_length_km": 10.64,
+      "n_measurements": 176,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 3.6015,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 24.7,
+        "total_loss_db": 3.489,
+        "delta_loss_db": -0.11250000000000027,
+        "n_events": 5,
+        "max_event_loss_db": 0.274,
+        "max_reflectance_db": -49.8,
+        "event_position_m": 6643.4,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F141",
+      "fiber_length_km": 24.72,
+      "n_measurements": 176,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 8.17,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 24.2,
+        "total_loss_db": 8.056,
+        "delta_loss_db": -0.11400000000000077,
+        "n_events": 6,
+        "max_event_loss_db": 0.249,
+        "max_reflectance_db": -48.8,
+        "event_position_m": 22744.9,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F110",
+      "fiber_length_km": 14.92,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 4.87,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 27.4,
+        "total_loss_db": 4.75,
+        "delta_loss_db": -0.1200000000000001,
+        "n_events": 5,
+        "max_event_loss_db": 0.204,
+        "max_reflectance_db": -46.1,
+        "event_position_m": 1887.2,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F018",
+      "fiber_length_km": 5.13,
+      "n_measurements": 178,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 2.1995,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 13.0,
+        "total_loss_db": 2.076,
+        "delta_loss_db": -0.12349999999999994,
+        "n_events": 3,
+        "max_event_loss_db": 0.357,
+        "max_reflectance_db": -46.8,
+        "event_position_m": 1905.9,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F170",
+      "fiber_length_km": 15.95,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 5.351,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 14.9,
+        "total_loss_db": 5.216,
+        "delta_loss_db": -0.1349999999999998,
+        "n_events": 3,
+        "max_event_loss_db": 0.36,
+        "max_reflectance_db": -45.6,
+        "event_position_m": 2468.4,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F176",
+      "fiber_length_km": 22.56,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 6.7465,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 18.9,
+        "total_loss_db": 6.597,
+        "delta_loss_db": -0.14949999999999974,
+        "n_events": 6,
+        "max_event_loss_db": 0.2,
+        "max_reflectance_db": -46.3,
+        "event_position_m": 19529.8,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F174",
+      "fiber_length_km": 17.95,
+      "n_measurements": 173,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 5.7204999999999995,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 18.8,
+        "total_loss_db": 5.559,
+        "delta_loss_db": -0.1614999999999993,
+        "n_events": 4,
+        "max_event_loss_db": 0.121,
+        "max_reflectance_db": -49.6,
+        "event_position_m": 11350.0,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F133",
+      "fiber_length_km": 7.39,
+      "n_measurements": 177,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 2.7545,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 14.9,
+        "total_loss_db": 2.579,
+        "delta_loss_db": -0.1755,
+        "n_events": 3,
+        "max_event_loss_db": 0.21,
+        "max_reflectance_db": -46.2,
+        "event_position_m": 255.4,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F090",
+      "fiber_length_km": 5.53,
+      "n_measurements": 178,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 2.5060000000000002,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 18.4,
+        "total_loss_db": 2.327,
+        "delta_loss_db": -0.17900000000000027,
+        "n_events": 8,
+        "max_event_loss_db": 0.234,
+        "max_reflectance_db": -46.7,
+        "event_position_m": 2738.6,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F005",
+      "fiber_length_km": 15.73,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 5.003,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 14.5,
+        "total_loss_db": 4.809,
+        "delta_loss_db": -0.19399999999999995,
+        "n_events": 3,
+        "max_event_loss_db": 0.288,
+        "max_reflectance_db": -46.2,
+        "event_position_m": 9136.7,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F197",
+      "fiber_length_km": 19.42,
+      "n_measurements": 175,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 5.4719999999999995,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 14.7,
+        "total_loss_db": 5.275,
+        "delta_loss_db": -0.19699999999999918,
+        "n_events": 2,
+        "max_event_loss_db": 0.318,
+        "max_reflectance_db": -44.8,
+        "event_position_m": 9517.9,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F004",
+      "fiber_length_km": 23.05,
+      "n_measurements": 172,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 7.6425,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 15.5,
+        "total_loss_db": 7.405,
+        "delta_loss_db": -0.23749999999999982,
+        "n_events": 7,
+        "max_event_loss_db": 0.312,
+        "max_reflectance_db": -47.9,
+        "event_position_m": 16110.6,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.004,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F121",
+      "fiber_length_km": 5.4,
+      "n_measurements": 172,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 3.1935000000000002,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 30,
+        "snr_db": 29.0,
+        "total_loss_db": 3.257,
+        "delta_loss_db": 0.06349999999999989,
+        "n_events": 7,
+        "max_event_loss_db": 0.785,
+        "max_reflectance_db": -35.3,
+        "event_position_m": 1002.0,
+        "event_type": "dirty_connector"
+      },
+      "risk": {
+        "score": 0.002,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F060",
+      "fiber_length_km": 24.82,
+      "n_measurements": 173,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 8.4775,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 27.7,
+        "total_loss_db": 8.513,
+        "delta_loss_db": 0.03550000000000075,
+        "n_events": 4,
+        "max_event_loss_db": 0.712,
+        "max_reflectance_db": -53.1,
+        "event_position_m": 20259.2,
+        "event_type": "bad_splice"
+      },
+      "risk": {
+        "score": 0.002,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F198",
+      "fiber_length_km": 24.57,
+      "n_measurements": 176,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 8.142,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 29.8,
+        "total_loss_db": 8.175,
+        "delta_loss_db": 0.03300000000000125,
+        "n_events": 7,
+        "max_event_loss_db": 0.766,
+        "max_reflectance_db": -34.9,
+        "event_position_m": 8304.8,
+        "event_type": "dirty_connector"
+      },
+      "risk": {
+        "score": 0.002,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F142",
+      "fiber_length_km": 24.72,
+      "n_measurements": 171,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 7.781000000000001,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 27.3,
+        "total_loss_db": 7.802,
+        "delta_loss_db": 0.02099999999999902,
+        "n_events": 4,
+        "max_event_loss_db": 0.248,
+        "max_reflectance_db": -53.1,
+        "event_position_m": 4703.1,
+        "event_type": "normal"
+      },
+      "risk": {
+        "score": 0.002,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F031",
+      "fiber_length_km": 21.97,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 7.5905000000000005,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 14.7,
+        "total_loss_db": 7.577,
+        "delta_loss_db": -0.013500000000000512,
+        "n_events": 7,
+        "max_event_loss_db": 0.694,
+        "max_reflectance_db": -46.0,
+        "event_position_m": 19389.3,
+        "event_type": "bad_splice"
+      },
+      "risk": {
+        "score": 0.002,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F177",
+      "fiber_length_km": 13.9,
+      "n_measurements": 176,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 5.3515,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 100,
+        "snr_db": 31.1,
+        "total_loss_db": 5.326,
+        "delta_loss_db": -0.025500000000000078,
+        "n_events": 6,
+        "max_event_loss_db": 0.633,
+        "max_reflectance_db": -35.0,
+        "event_position_m": 4035.1,
+        "event_type": "dirty_connector"
+      },
+      "risk": {
+        "score": 0.002,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F129",
+      "fiber_length_km": 24.92,
+      "n_measurements": 176,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 7.3580000000000005,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 24.7,
+        "total_loss_db": 7.326,
+        "delta_loss_db": -0.03200000000000092,
+        "n_events": 5,
+        "max_event_loss_db": 0.412,
+        "max_reflectance_db": -35.6,
+        "event_position_m": 5377.0,
+        "event_type": "dirty_connector"
+      },
+      "risk": {
+        "score": 0.002,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F051",
+      "fiber_length_km": 9.19,
+      "n_measurements": 175,
+      "first_timestamp": "2026-01-02T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 3.564,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 30.8,
+        "total_loss_db": 3.513,
+        "delta_loss_db": -0.051000000000000156,
+        "n_events": 5,
+        "max_event_loss_db": 0.314,
+        "max_reflectance_db": -34.7,
+        "event_position_m": 2617.3,
+        "event_type": "dirty_connector"
+      },
+      "risk": {
+        "score": 0.002,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F007",
+      "fiber_length_km": 19.54,
+      "n_measurements": 171,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 6.645,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 29.4,
+        "total_loss_db": 6.689,
+        "delta_loss_db": 0.04400000000000048,
+        "n_events": 3,
+        "max_event_loss_db": 0.46,
+        "max_reflectance_db": -34.6,
+        "event_position_m": 10507.5,
+        "event_type": "dirty_connector"
+      },
+      "risk": {
+        "score": 0.0,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    },
+    {
+      "fiber_id": "F128",
+      "fiber_length_km": 8.06,
+      "n_measurements": 174,
+      "first_timestamp": "2026-01-01T03:00:00",
+      "last_timestamp": "2026-06-29T03:00:00",
+      "baseline_loss_db": 3.9139999999999997,
+      "last": {
+        "timestamp": "2026-06-29T03:00:00",
+        "wavelength_nm": 1650,
+        "pulse_ns": 10,
+        "snr_db": 30.3,
+        "total_loss_db": 3.951,
+        "delta_loss_db": 0.037000000000000366,
+        "n_events": 6,
+        "max_event_loss_db": 0.885,
+        "max_reflectance_db": -46.1,
+        "event_position_m": 631.4,
+        "event_type": "bending_event"
+      },
+      "risk": {
+        "score": 0.0,
+        "level": "low",
+        "method": "ml_model",
+        "horizon_days": 7,
+        "reasons": [
+          "O modelo de IA estima 0% de probabilidade de falha nos próximos 7 dias."
+        ]
+      }
+    }
+  ]
+}
