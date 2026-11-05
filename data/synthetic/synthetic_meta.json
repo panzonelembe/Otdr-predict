@@ -1,0 +1,97 @@
+{
+  "data_source": "synthetic",
+  "warning": "Dados simulados: demonstram o método, não o desempenho em redes reais.",
+  "n_fibers": 200,
+  "n_rows": 31012,
+  "n_fibers_with_failure": 70,
+  "n_fibers_failed_in_window": 56,
+  "positive_rate": 0.0144,
+  "scenario_counts": {
+    "bad_splice_to_failure": 18,
+    "bend_to_failure": 20,
+    "degrade_repaired": 20,
+    "dirty_connector_to_failure": 16,
+    "healthy": 70,
+    "stable_event": 30,
+    "sudden_cut": 16,
+    "tapping": 10
+  },
+  "config": {
+    "seed": 42,
+    "n_fibers": 200,
+    "n_days": 180,
+    "horizon_days": 7,
+    "start_date": "2026-01-01",
+    "measure_hour": 3,
+    "missing_rate": 0.03,
+    "tail_days": 30,
+    "wavelength_nm": 1650,
+    "atten_db_km": [
+      0.25,
+      0.3
+    ],
+    "length_km": [
+      2.0,
+      25.0
+    ],
+    "n_connectors": [
+      2,
+      4
+    ],
+    "n_splices": [
+      1,
+      4
+    ],
+    "connector_loss_db": [
+      0.1,
+      0.25
+    ],
+    "splice_loss_db": [
+      0.02,
+      0.1
+    ],
+    "connector_reflect_db": [
+      -55.0,
+      -45.0
+    ],
+    "splice_reflect_db": -70.0,
+    "seasonal_amp_db": [
+      0.01,
+      0.05
+    ],
+    "detection_loss_db": 0.05,
+    "anomaly_loss_db": 0.3,
+    "fail_loss_db": 3.0,
+    "cut_loss_db": 40.0,
+    "cut_reflect_db": -14.0,
+    "dirty_reflect_end_db": -25.0,
+    "snr_base_db": [
+      15.0,
+      30.0
+    ],
+    "snr_daily_std": 1.5,
+    "loss_noise_k": 0.5,
+    "position_noise_m": 1.0,
+    "pulse_widths_ns": [
+      10,
+      30,
+      100
+    ],
+    "pulse_change_prob": 0.05,
+    "pulse_bias_std_db": 0.04,
+    "degrade_days": [
+      20,
+      90
+    ],
+    "weights": {
+      "healthy": 0.35,
+      "stable_event": 0.15,
+      "tapping": 0.05,
+      "degrade_repaired": 0.1,
+      "bend_to_failure": 0.1,
+      "dirty_connector_to_failure": 0.08,
+      "bad_splice_to_failure": 0.09,
+      "sudden_cut": 0.08
+    }
+  }
+}
