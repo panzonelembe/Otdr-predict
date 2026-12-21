@@ -1,0 +1,4 @@
+fiber_id,timestamp,tipo,posicao_m,origem,accao,notas
+L001,2026-10-29T10:20:00,curvatura,2043,provocada,aperto passo 1,mandril de 20 mm
+L001,2026-10-29T11:40:00,corte,2043,provocada,fibra partida,falha final
+L001,2026-10-29T12:00:00,reparacao,2043,accao,fibra reparada,medicao de confirmacao

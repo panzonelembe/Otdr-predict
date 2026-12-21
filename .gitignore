@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Segredos e configuração local
+.env
+
+# Bases geradas automaticamente pela API
+*.sqlite
+*.sqlite-*
+*.sqlite.tmp
+*.db
+*.db-*
+
+# Artefactos locais de desenvolvimento
+.coverage
+.coverage.*
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+*.log
+
+# Dados: os reais são CONFIDENCIAIS (a entidade pediu anonimização). Nunca versionar.
+data/real/
+data/raw/
+data/interim/
+data/processed/
+
+# Modelos treinados (regeneráveis)
+backend/ml/artifacts/*.joblib

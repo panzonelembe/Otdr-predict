@@ -1,0 +1,19 @@
+{
+  "score": 0.672,
+  "level": "high",
+  "method": "ml_model",
+  "horizon_days": 7,
+  "reasons": [
+    "O modelo de IA estima 67% de probabilidade de falha nos próximos 7 dias.",
+    "A perda sobe 0,097 dB/dia e deve atingir o limite de falha (3,0 dB) em cerca de 6 dias.",
+    "Perda do evento em 2,42 dB, perto do limite de falha (3,0 dB)."
+  ],
+  "fiber_id": "F120",
+  "as_of": "2026-06-29T03:00:00",
+  "fail_loss_db": 3.0,
+  "metrics": {
+    "current_event_loss_db": 2.423,
+    "slope_db_per_day": 0.0969,
+    "days_to_threshold": 6.0
+  }
+}

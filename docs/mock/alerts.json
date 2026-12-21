@@ -1,0 +1,117 @@
+{
+  "as_of": "2026-06-29T03:00:00",
+  "window_days": 14,
+  "total": 11,
+  "items": [
+    {
+      "id": "F025:failure:2026-06-19",
+      "fiber_id": "F025",
+      "kind": "failure",
+      "severity": "critical",
+      "message": "F025: A última medição indica corte da fibra.",
+      "timestamp": "2026-06-19T03:00:00",
+      "risk_score": 1.0,
+      "event_type": "fiber_cut"
+    },
+    {
+      "id": "F026:failure:2026-06-18",
+      "fiber_id": "F026",
+      "kind": "failure",
+      "severity": "critical",
+      "message": "F026: A perda do evento (3,21 dB) atingiu o limite de falha (3,0 dB).",
+      "timestamp": "2026-06-18T03:00:00",
+      "risk_score": 1.0,
+      "event_type": "dirty_connector"
+    },
+    {
+      "id": "F038:failure:2026-06-15",
+      "fiber_id": "F038",
+      "kind": "failure",
+      "severity": "critical",
+      "message": "F038: A perda do evento (3,56 dB) atingiu o limite de falha (3,0 dB).",
+      "timestamp": "2026-06-15T03:00:00",
+      "risk_score": 1.0,
+      "event_type": "bending_event"
+    },
+    {
+      "id": "F057:failure:2026-06-29",
+      "fiber_id": "F057",
+      "kind": "failure",
+      "severity": "critical",
+      "message": "F057: A perda do evento (2,96 dB) está dentro da tolerância de medição (0,10 dB) do limite de falha (3,0 dB).",
+      "timestamp": "2026-06-29T03:00:00",
+      "risk_score": 1.0,
+      "event_type": "bad_splice"
+    },
+    {
+      "id": "F100:failure:2026-06-28",
+      "fiber_id": "F100",
+      "kind": "failure",
+      "severity": "critical",
+      "message": "F100: A perda do evento (3,15 dB) atingiu o limite de falha (3,0 dB).",
+      "timestamp": "2026-06-28T03:00:00",
+      "risk_score": 1.0,
+      "event_type": "bad_splice"
+    },
+    {
+      "id": "F139:failure:2026-06-25",
+      "fiber_id": "F139",
+      "kind": "failure",
+      "severity": "critical",
+      "message": "F139: A perda do evento (3,07 dB) atingiu o limite de falha (3,0 dB).",
+      "timestamp": "2026-06-25T03:00:00",
+      "risk_score": 1.0,
+      "event_type": "bending_event"
+    },
+    {
+      "id": "F157:failure:2026-06-28",
+      "fiber_id": "F157",
+      "kind": "failure",
+      "severity": "critical",
+      "message": "F157: A perda do evento (2,97 dB) está dentro da tolerância de medição (0,10 dB) do limite de falha (3,0 dB).",
+      "timestamp": "2026-06-28T03:00:00",
+      "risk_score": 1.0,
+      "event_type": "bending_event"
+    },
+    {
+      "id": "F120:high_risk:2026-06-29",
+      "fiber_id": "F120",
+      "kind": "high_risk",
+      "severity": "high",
+      "message": "F120: risco alto de falha nos próximos 7 dias (probabilidade 67%).",
+      "timestamp": "2026-06-29T03:00:00",
+      "risk_score": 0.672,
+      "event_type": "dirty_connector"
+    },
+    {
+      "id": "F111:high_risk:2026-06-29",
+      "fiber_id": "F111",
+      "kind": "high_risk",
+      "severity": "high",
+      "message": "F111: risco alto de falha nos próximos 7 dias (probabilidade 62%).",
+      "timestamp": "2026-06-29T03:00:00",
+      "risk_score": 0.619,
+      "event_type": "bad_splice"
+    },
+    {
+      "id": "F162:high_risk:2026-06-29",
+      "fiber_id": "F162",
+      "kind": "high_risk",
+      "severity": "high",
+      "message": "F162: risco alto de falha nos próximos 7 dias (probabilidade 62%).",
+      "timestamp": "2026-06-29T03:00:00",
+      "risk_score": 0.619,
+      "event_type": "dirty_connector"
+    },
+    {
+      "id": "F145:medium_risk:2026-06-29",
+      "fiber_id": "F145",
+      "kind": "medium_risk",
+      "severity": "medium",
+      "message": "F145: risco médio de falha nos próximos 7 dias (probabilidade 24%).",
+      "timestamp": "2026-06-29T03:00:00",
+      "risk_score": 0.244,
+      "event_type": "bad_splice"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "app": "OTDR Predict API",
+  "version": "0.1.0",
+  "data_source": "synthetic",
+  "is_simulated": true,
+  "warning": "Dados simulados – demonstração. Os resultados mostram que o método funciona, não o desempenho em redes reais.",
+  "data_available": true,
+  "dataset": {
+    "n_fibers": 200,
+    "n_rows": 31012,
+    "start_date": "2026-01-01",
+    "end_date": "2026-06-29",
+    "n_fibers_with_failure": 70,
+    "n_fibers_failed_in_window": 56,
+    "positive_rate": 0.0144,
+    "horizon_days": 7
+  },
+  "hint": null
+}

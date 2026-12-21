@@ -1,0 +1,48 @@
+
+### xgboost contra rules (split=fiber; menor é melhor em fa_*)
+
+          metric      A     B   diff  ic95_lo  ic95_hi A_melhor_em
+          recall  0.545 0.351  0.193    0.142    0.245       18/20
+       precision  0.449 0.555 -0.107   -0.160   -0.057        2/20
+              f1  0.472 0.424  0.048    0.028    0.068       17/20
+          auc_pr  0.445 0.365  0.079    0.036    0.118       17/20
+     detect_rate  0.704 0.680  0.024   -0.014    0.064        8/20
+lead_median_days 11.650 5.775  5.875    4.625    7.200       20/20
+   fa_fiber_rate  0.068 0.019  0.049    0.032    0.068        0/20
+fa_per_1000_rows  2.591 1.030  1.562    0.982    2.204        1/20
+
+### random_forest contra rules (split=fiber; menor é melhor em fa_*)
+
+          metric      A     B   diff  ic95_lo  ic95_hi A_melhor_em
+          recall  0.523 0.351  0.172    0.113    0.232       18/20
+       precision  0.478 0.555 -0.078   -0.120   -0.036        5/20
+              f1  0.479 0.424  0.055    0.031    0.077       16/20
+          auc_pr  0.492 0.365  0.127    0.084    0.167       17/20
+     detect_rate  0.683 0.680  0.003   -0.034    0.038        8/20
+lead_median_days 10.500 5.775  4.725    3.475    6.100       19/20
+   fa_fiber_rate  0.044 0.019  0.025    0.015    0.036        0/20
+fa_per_1000_rows  2.080 1.030  1.050    0.511    1.712        2/20
+
+### xgboost@FA_regras contra rules (split=fiber; menor é melhor em fa_*)
+
+          metric     A     B   diff  ic95_lo  ic95_hi A_melhor_em
+          recall 0.258 0.351 -0.093   -0.168   -0.022        7/20
+       precision 0.610 0.555  0.055   -0.076    0.171       13/20
+              f1 0.322 0.424 -0.102   -0.175   -0.041        4/20
+          auc_pr 0.445 0.365  0.079    0.036    0.118       17/20
+     detect_rate 0.429 0.680 -0.251   -0.351   -0.155        1/20
+lead_median_days 7.472 5.775  1.778    0.472    3.278       11/18
+   fa_fiber_rate 0.020 0.019  0.001   -0.011    0.014        6/20
+fa_per_1000_rows 0.334 1.030 -0.696   -1.207   -0.184        9/20
+
+### random_forest@FA_regras contra rules (split=fiber; menor é melhor em fa_*)
+
+          metric     A     B   diff  ic95_lo  ic95_hi A_melhor_em
+          recall 0.263 0.351 -0.088   -0.147   -0.032        7/20
+       precision 0.774 0.555  0.219    0.119    0.324       17/20
+              f1 0.356 0.424 -0.068   -0.122   -0.014        7/20
+          auc_pr 0.492 0.365  0.127    0.084    0.167       17/20
+     detect_rate 0.464 0.680 -0.215   -0.297   -0.142        1/20
+lead_median_days 6.475 5.775  0.700   -0.125    1.475       12/20
+   fa_fiber_rate 0.014 0.019 -0.005   -0.014    0.006        9/20
+fa_per_1000_rows 0.198 1.030 -0.832   -1.337   -0.334       11/20

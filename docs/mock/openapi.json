@@ -1,0 +1,1146 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "OTDR Predict API",
+    "description": "Diagnóstico de eventos e previsão de falhas em fibra óptica a partir de medições OTDR.",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/meta": {
+      "get": {
+        "tags": [
+          "sistema"
+        ],
+        "summary": "Meta",
+        "description": "Quando `is_simulated` é true o painel mostra o banner; com DATA_SOURCE=real o aviso some sozinho.\nOs números do dataset vêm da própria base, por isso valem para dados simulados e reais.",
+        "operationId": "meta_meta_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MetaResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/fibers": {
+      "get": {
+        "tags": [
+          "fibras"
+        ],
+        "summary": "List Fibers",
+        "operationId": "list_fibers_fibers_get",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Procura no código da fibra (ex.: F01).",
+              "title": "Q"
+            },
+            "description": "Procura no código da fibra (ex.: F01)."
+          },
+          {
+            "name": "level",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "low",
+                    "medium",
+                    "high",
+                    "failed"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Filtra pelo nível de risco.",
+              "title": "Level"
+            },
+            "description": "Filtra pelo nível de risco."
+          },
+          {
+            "name": "event_type",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "normal",
+                    "fiber_tapping",
+                    "bad_splice",
+                    "bending_event",
+                    "dirty_connector",
+                    "fiber_cut"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Filtra pelo tipo de evento da última medição.",
+              "title": "Event Type"
+            },
+            "description": "Filtra pelo tipo de evento da última medição."
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "enum": [
+                "risk",
+                "delta_loss",
+                "fiber_id",
+                "last_seen"
+              ],
+              "type": "string",
+              "description": "risk = mais arriscadas primeiro; delta_loss = maior subida de perda primeiro.",
+              "default": "risk",
+              "title": "Sort"
+            },
+            "description": "risk = mais arriscadas primeiro; delta_loss = maior subida de perda primeiro."
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 500,
+              "minimum": 1,
+              "default": 50,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "default": 0,
+              "title": "Offset"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/FiberList"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/fibers/{fiber_id}": {
+      "get": {
+        "tags": [
+          "fibras"
+        ],
+        "summary": "Get Fiber",
+        "operationId": "get_fiber_fibers__fiber_id__get",
+        "parameters": [
+          {
+            "name": "fiber_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Fiber Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/FiberSummary"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/fibers/{fiber_id}/measurements": {
+      "get": {
+        "tags": [
+          "fibras"
+        ],
+        "summary": "Get Measurements",
+        "operationId": "get_measurements_fibers__fiber_id__measurements_get",
+        "parameters": [
+          {
+            "name": "fiber_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Fiber Id"
+            }
+          },
+          {
+            "name": "start",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "date"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Primeiro dia (inclusive).",
+              "title": "Start"
+            },
+            "description": "Primeiro dia (inclusive)."
+          },
+          {
+            "name": "end",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "date"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Último dia (inclusive).",
+              "title": "End"
+            },
+            "description": "Último dia (inclusive)."
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 5000,
+              "minimum": 1,
+              "description": "Máximo de medições; vêm as mais recentes.",
+              "default": 1000,
+              "title": "Limit"
+            },
+            "description": "Máximo de medições; vêm as mais recentes."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MeasurementsResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/fibers/{fiber_id}/risk": {
+      "get": {
+        "tags": [
+          "risco"
+        ],
+        "summary": "Fiber Risk",
+        "description": "Hoje usa a referência por regras (`method` = \"rules\"). Quando o modelo treinado estiver ligado,\n`method` passa a \"ml_model\" e o formato da resposta não muda.",
+        "operationId": "fiber_risk_fibers__fiber_id__risk_get",
+        "parameters": [
+          {
+            "name": "fiber_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Fiber Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RiskDetail"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/alerts": {
+      "get": {
+        "tags": [
+          "alertas"
+        ],
+        "summary": "List Alerts",
+        "operationId": "list_alerts_alerts_get",
+        "parameters": [
+          {
+            "name": "days",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "maximum": 365,
+                  "minimum": 1
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Janela em dias (por defeito, ALERT_WINDOW_DAYS).",
+              "title": "Days"
+            },
+            "description": "Janela em dias (por defeito, ALERT_WINDOW_DAYS)."
+          },
+          {
+            "name": "severity",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "critical",
+                    "high",
+                    "medium"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Severity"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "maximum": 500,
+                  "minimum": 1
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Limit"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AlertList"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/health": {
+      "get": {
+        "tags": [
+          "sistema"
+        ],
+        "summary": "Health",
+        "description": "Verificação rápida de que a API está de pé.",
+        "operationId": "health_health_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Alert": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id",
+            "examples": [
+              "F012:high_risk:2026-06-29"
+            ]
+          },
+          "fiber_id": {
+            "type": "string",
+            "title": "Fiber Id"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "failure",
+              "high_risk",
+              "medium_risk",
+              "tapping"
+            ],
+            "title": "Kind"
+          },
+          "severity": {
+            "type": "string",
+            "enum": [
+              "critical",
+              "high",
+              "medium"
+            ],
+            "title": "Severity"
+          },
+          "message": {
+            "type": "string",
+            "title": "Message"
+          },
+          "timestamp": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Timestamp",
+            "description": "Quando: última medição (ou início do evento, no caso de escuta)."
+          },
+          "risk_score": {
+            "type": "number",
+            "title": "Risk Score"
+          },
+          "event_type": {
+            "type": "string",
+            "enum": [
+              "normal",
+              "fiber_tapping",
+              "bad_splice",
+              "bending_event",
+              "dirty_connector",
+              "fiber_cut"
+            ],
+            "title": "Event Type"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "fiber_id",
+          "kind",
+          "severity",
+          "message",
+          "timestamp",
+          "risk_score",
+          "event_type"
+        ],
+        "title": "Alert"
+      },
+      "AlertList": {
+        "properties": {
+          "as_of": {
+            "type": "string",
+            "format": "date-time",
+            "title": "As Of",
+            "description": "Última medição de todo o dataset (o 'agora' do painel)."
+          },
+          "window_days": {
+            "type": "integer",
+            "title": "Window Days"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          },
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/Alert"
+            },
+            "type": "array",
+            "title": "Items",
+            "description": "Do mais grave para o menos grave."
+          }
+        },
+        "type": "object",
+        "required": [
+          "as_of",
+          "window_days",
+          "total",
+          "items"
+        ],
+        "title": "AlertList"
+      },
+      "DatasetInfo": {
+        "properties": {
+          "n_fibers": {
+            "type": "integer",
+            "title": "N Fibers"
+          },
+          "n_rows": {
+            "type": "integer",
+            "title": "N Rows"
+          },
+          "start_date": {
+            "type": "string",
+            "title": "Start Date",
+            "description": "Primeira data com medições (AAAA-MM-DD)."
+          },
+          "end_date": {
+            "type": "string",
+            "title": "End Date",
+            "description": "Última data com medições (AAAA-MM-DD)."
+          },
+          "n_fibers_with_failure": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "N Fibers With Failure"
+          },
+          "n_fibers_failed_in_window": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "N Fibers Failed In Window"
+          },
+          "positive_rate": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Positive Rate",
+            "description": "Fracção de medições com falha nos próximos H dias."
+          },
+          "horizon_days": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Horizon Days",
+            "description": "H: horizonte da previsão, em dias."
+          }
+        },
+        "type": "object",
+        "required": [
+          "n_fibers",
+          "n_rows",
+          "start_date",
+          "end_date"
+        ],
+        "title": "DatasetInfo"
+      },
+      "FiberList": {
+        "properties": {
+          "total": {
+            "type": "integer",
+            "title": "Total",
+            "description": "Total de fibras que cumprem os filtros (antes da paginação)."
+          },
+          "counts": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "type": "object",
+            "title": "Counts",
+            "description": "Fibras por nível de risco em TODO o dataset (ignora filtros): low, medium, high, failed."
+          },
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/FiberSummary"
+            },
+            "type": "array",
+            "title": "Items"
+          }
+        },
+        "type": "object",
+        "required": [
+          "total",
+          "counts",
+          "items"
+        ],
+        "title": "FiberList"
+      },
+      "FiberSummary": {
+        "properties": {
+          "fiber_id": {
+            "type": "string",
+            "title": "Fiber Id",
+            "examples": [
+              "F001"
+            ]
+          },
+          "fiber_length_km": {
+            "type": "number",
+            "title": "Fiber Length Km"
+          },
+          "n_measurements": {
+            "type": "integer",
+            "title": "N Measurements"
+          },
+          "first_timestamp": {
+            "type": "string",
+            "format": "date-time",
+            "title": "First Timestamp"
+          },
+          "last_timestamp": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Last Timestamp"
+          },
+          "baseline_loss_db": {
+            "type": "number",
+            "title": "Baseline Loss Db",
+            "description": "Perda de referência: mediana das primeiras medições da fibra."
+          },
+          "last": {
+            "$ref": "#/components/schemas/Measurement",
+            "description": "Última medição da fibra."
+          },
+          "risk": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/RiskInfo"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "fiber_id",
+          "fiber_length_km",
+          "n_measurements",
+          "first_timestamp",
+          "last_timestamp",
+          "baseline_loss_db",
+          "last"
+        ],
+        "title": "FiberSummary"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "Measurement": {
+        "properties": {
+          "timestamp": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Timestamp"
+          },
+          "wavelength_nm": {
+            "type": "integer",
+            "title": "Wavelength Nm"
+          },
+          "pulse_ns": {
+            "type": "integer",
+            "title": "Pulse Ns"
+          },
+          "snr_db": {
+            "type": "number",
+            "title": "Snr Db"
+          },
+          "total_loss_db": {
+            "type": "number",
+            "title": "Total Loss Db",
+            "description": "Perda total do enlace (dB)."
+          },
+          "delta_loss_db": {
+            "type": "number",
+            "title": "Delta Loss Db",
+            "description": "Perda total menos a perda de referência da fibra (dB). Sobe quando a fibra degrada."
+          },
+          "n_events": {
+            "type": "integer",
+            "title": "N Events"
+          },
+          "max_event_loss_db": {
+            "type": "number",
+            "title": "Max Event Loss Db"
+          },
+          "max_reflectance_db": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Max Reflectance Db",
+            "description": "Null se nenhum evento foi detectado."
+          },
+          "event_position_m": {
+            "type": "number",
+            "title": "Event Position M"
+          },
+          "event_type": {
+            "type": "string",
+            "enum": [
+              "normal",
+              "fiber_tapping",
+              "bad_splice",
+              "bending_event",
+              "dirty_connector",
+              "fiber_cut"
+            ],
+            "title": "Event Type",
+            "description": "Tipo do evento dominante; 'normal' se não há anomalia."
+          }
+        },
+        "type": "object",
+        "required": [
+          "timestamp",
+          "wavelength_nm",
+          "pulse_ns",
+          "snr_db",
+          "total_loss_db",
+          "delta_loss_db",
+          "n_events",
+          "max_event_loss_db",
+          "event_position_m",
+          "event_type"
+        ],
+        "title": "Measurement"
+      },
+      "MeasurementsResponse": {
+        "properties": {
+          "fiber_id": {
+            "type": "string",
+            "title": "Fiber Id"
+          },
+          "baseline_loss_db": {
+            "type": "number",
+            "title": "Baseline Loss Db"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total",
+            "description": "Medições no intervalo pedido (antes de aplicar `limit`)."
+          },
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/Measurement"
+            },
+            "type": "array",
+            "title": "Items",
+            "description": "Ordem cronológica. Com `limit`, vêm as mais recentes."
+          }
+        },
+        "type": "object",
+        "required": [
+          "fiber_id",
+          "baseline_loss_db",
+          "total",
+          "items"
+        ],
+        "title": "MeasurementsResponse"
+      },
+      "MetaResponse": {
+        "properties": {
+          "app": {
+            "type": "string",
+            "title": "App"
+          },
+          "version": {
+            "type": "string",
+            "title": "Version"
+          },
+          "data_source": {
+            "type": "string",
+            "enum": [
+              "synthetic",
+              "real"
+            ],
+            "title": "Data Source"
+          },
+          "is_simulated": {
+            "type": "boolean",
+            "title": "Is Simulated",
+            "description": "Se true, o painel deve mostrar o banner de dados simulados."
+          },
+          "warning": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Warning",
+            "description": "Texto do banner (null quando os dados são reais)."
+          },
+          "data_available": {
+            "type": "boolean",
+            "title": "Data Available"
+          },
+          "dataset": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/DatasetInfo"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "hint": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Hint"
+          }
+        },
+        "type": "object",
+        "required": [
+          "app",
+          "version",
+          "data_source",
+          "is_simulated",
+          "data_available"
+        ],
+        "title": "MetaResponse"
+      },
+      "RiskDetail": {
+        "properties": {
+          "score": {
+            "type": "number",
+            "maximum": 1.0,
+            "minimum": 0.0,
+            "title": "Score",
+            "description": "Índice de risco 0–1. Com method='rules' NÃO é uma probabilidade calibrada, serve para ordenar. Com method='ml_model' passa a ser a probabilidade prevista de falha nos próximos horizon_days."
+          },
+          "level": {
+            "type": "string",
+            "enum": [
+              "low",
+              "medium",
+              "high",
+              "failed"
+            ],
+            "title": "Level",
+            "description": "failed = a fibra já falhou; high/medium/low = risco de falhar."
+          },
+          "method": {
+            "type": "string",
+            "enum": [
+              "rules",
+              "ml_model"
+            ],
+            "title": "Method",
+            "description": "Como foi calculado. O formato é igual nos dois casos."
+          },
+          "horizon_days": {
+            "type": "integer",
+            "title": "Horizon Days",
+            "description": "H: janela da previsão, em dias."
+          },
+          "reasons": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Reasons",
+            "description": "Porquê deste nível, em português, para mostrar ao técnico."
+          },
+          "fiber_id": {
+            "type": "string",
+            "title": "Fiber Id"
+          },
+          "as_of": {
+            "type": "string",
+            "format": "date-time",
+            "title": "As Of",
+            "description": "Data da última medição considerada."
+          },
+          "fail_loss_db": {
+            "type": "number",
+            "title": "Fail Loss Db",
+            "description": "Limite de falha usado (dB)."
+          },
+          "metrics": {
+            "$ref": "#/components/schemas/RiskMetrics"
+          }
+        },
+        "type": "object",
+        "required": [
+          "score",
+          "level",
+          "method",
+          "horizon_days",
+          "reasons",
+          "fiber_id",
+          "as_of",
+          "fail_loss_db",
+          "metrics"
+        ],
+        "title": "RiskDetail"
+      },
+      "RiskInfo": {
+        "properties": {
+          "score": {
+            "type": "number",
+            "maximum": 1.0,
+            "minimum": 0.0,
+            "title": "Score",
+            "description": "Índice de risco 0–1. Com method='rules' NÃO é uma probabilidade calibrada, serve para ordenar. Com method='ml_model' passa a ser a probabilidade prevista de falha nos próximos horizon_days."
+          },
+          "level": {
+            "type": "string",
+            "enum": [
+              "low",
+              "medium",
+              "high",
+              "failed"
+            ],
+            "title": "Level",
+            "description": "failed = a fibra já falhou; high/medium/low = risco de falhar."
+          },
+          "method": {
+            "type": "string",
+            "enum": [
+              "rules",
+              "ml_model"
+            ],
+            "title": "Method",
+            "description": "Como foi calculado. O formato é igual nos dois casos."
+          },
+          "horizon_days": {
+            "type": "integer",
+            "title": "Horizon Days",
+            "description": "H: janela da previsão, em dias."
+          },
+          "reasons": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Reasons",
+            "description": "Porquê deste nível, em português, para mostrar ao técnico."
+          }
+        },
+        "type": "object",
+        "required": [
+          "score",
+          "level",
+          "method",
+          "horizon_days",
+          "reasons"
+        ],
+        "title": "RiskInfo"
+      },
+      "RiskMetrics": {
+        "properties": {
+          "current_event_loss_db": {
+            "type": "number",
+            "title": "Current Event Loss Db",
+            "description": "Perda actual do pior evento (mediana das últimas medições)."
+          },
+          "slope_db_per_day": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Slope Db Per Day",
+            "description": "Tendência da perda nos últimos 14 dias; null se faltam dados."
+          },
+          "days_to_threshold": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Days To Threshold",
+            "description": "Dias até cruzar o limite de falha se o ritmo se mantiver; null se a perda não está a subir."
+          }
+        },
+        "type": "object",
+        "required": [
+          "current_event_loss_db"
+        ],
+        "title": "RiskMetrics"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      }
+    }
+  }
+}
